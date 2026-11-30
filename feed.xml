@@ -9,6 +9,15 @@
   <author><name>每日简报</name></author>
   <icon>https://jianbao.space/favicon-32.png</icon>
   <entry>
+    <title>每日简报 · 2026年11月30日</title>
+    <link rel="alternate" type="text/html" href="https://jianbao.space/2026/2026-11-30.html"/>
+    <id>https://jianbao.space/2026/2026-11-30.html</id>
+    <published>2026-11-30T08:00:00+08:00</published>
+    <updated>2026-11-30T08:00:00+08:00</updated>
+    <category term="每日简报"/>
+    <summary>密码学家成立审查组，但Anthropic破密传闻仍未证实；卫星测出非洲沿海城市下沉或放大洪涝；大学入学系统遭入侵，阿尔茨海默序贯筛查显示可减少后续检查。</summary>
+  </entry>
+  <entry>
     <title>AI 前沿情报日报｜2026-11-30</title>
     <link rel="alternate" type="text/html" href="https://jianbao.space/ai/2026-11-30.html"/>
     <id>https://jianbao.space/ai/2026-11-30.html</id>
@@ -268,14 +277,5 @@
     <updated>2026-11-10T08:00:00+08:00</updated>
     <category term="AI 前沿情报日报"/>
     <summary>Anthropic 发布 Claude Fable 5.2 与 Mythos 5.2：在自家公布的多数评测中领先 Opus 5.5、GPT-6 Astra 和 Gemini 4 Carbon，价格降约两成；同时说明训练时有意把内核优化、模…</summary>
-  </entry>
-  <entry>
-    <title>每日简报 · 2026年11月9日</title>
-    <link rel="alternate" type="text/html" href="https://jianbao.space/2026/2026-11-09.html"/>
-    <id>https://jianbao.space/2026/2026-11-09.html</id>
-    <published>2026-11-09T08:00:00+08:00</published>
-    <updated>2026-11-09T08:00:00+08:00</updated>
-    <category term="每日简报"/>
-    <summary>台积电据报应英伟达要求规划 3D DRAM；OpenSSH 长密码绕过漏洞遭利用；一种矿物补充剂延长雄鼠寿命。</summary>
   </entry>
 </feed>
