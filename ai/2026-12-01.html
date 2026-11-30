@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI 前沿情报日报｜2026-12-01</title>
+  <!-- site-meta:start -->
+  <meta name="description" content="破密传闻落地为一组可核对的数学结果：Anthropic 公开四篇格密码论文及 Lean 形式化证明，核心是一个攻击部分 Module-LWE、Ring-LWE 问题的量子准多项式时间算法。对现行 ML-KEM、ML-DSA 远不实用，与…">
+  <link rel="canonical" href="https://jianbao.space/ai/2026-12-01.html">
+  <link rel="alternate" type="application/atom+xml" title="每日简报 · 订阅" href="/feed.xml">
+  <meta property="og:site_name" content="每日简报">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="AI 前沿情报日报｜2026-12-01">
+  <meta property="og:description" content="破密传闻落地为一组可核对的数学结果：Anthropic 公开四篇格密码论文及 Lean 形式化证明，核心是一个攻击部分 Module-LWE、Ring-LWE 问题的量子准多项式时间算法。对现行 ML-KEM、ML-DSA 远不实用，与…">
+  <meta property="og:url" content="https://jianbao.space/ai/2026-12-01.html">
+  <meta property="og:image" content="https://jianbao.space/icon-512.png">
+  <meta property="article:published_time" content="2026-12-01T08:00:00+08:00">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="AI 前沿情报日报｜2026-12-01">
+  <meta name="twitter:description" content="破密传闻落地为一组可核对的数学结果：Anthropic 公开四篇格密码论文及 Lean 形式化证明，核心是一个攻击部分 Module-LWE、Ring-LWE 问题的量子准多项式时间算法。对现行 ML-KEM、ML-DSA 远不实用，与…">
+  <!-- site-meta:end -->
+  <meta name="generator" content="ai-daily-v2">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="stylesheet" href="/assets/briefing.css?v=6bc964c5">
+</head>
+<body class="ai-page">
+<nav class="bar" aria-label="导航"><div class="bar-in"><a class="brand" href="/">每日简报</a><div class="chips"><a class="chip c-ai" href="#sec-1">核心判断</a><a class="chip" href="#sec-2">重点<span>3</span></a><a class="chip" href="#sec-3">信号<span>1</span></a><a class="chip" href="#sec-4">简讯</a><a class="chip" href="#sec-5">纠错</a><a class="chip" href="#sec-6">实务</a></div><div class="links"><a href="/2026/2026-11-30.html">最新简报</a><a href="/ai/">AI 归档</a><a href="/feed.xml" class="opt">订阅</a></div></div></nav>
+<div class="page">
+  <aside class="rail" aria-label="本页目录"><p class="rail-h">本页目录</p><p class="rail-sec"><a href="#sec-2">重点消息</a></p><ol><li><a href="#story-1">Anthropic 公开格密码量子攻击结果</a></li><li><a href="#story-2">Anthropic 推迟下一代预训练并试行 14 天等待期</a></li><li><a href="#story-3">OpenAI 提出超级智能“能力上限”原则</a></li></ol><p class="rail-sec"><a href="#sec-3">早期信号</a></p><ol><li><a href="#story-4">英伟达 GPU 租赁价格据报下跌两成以上</a></li></ol><p class="rail-sec"><a href="#sec-4">简讯</a></p><p class="rail-sec"><a href="#sec-5">更新与纠错</a></p><p class="rail-sec"><a href="#sec-6">实务观察</a></p></aside>
+  <main>
+    <header class="mast">
+      <h1><a class="home" href="/ai/">AI 前沿情报日报</a></h1>
+      <p class="meta"><time datetime="2026-12-01">2026年12月1日 周二</time><span>阅读约 6 分钟</span><span>3 条重点 · 1 条信号</span></p>
+    </header>
+<section id="sec-1" class="core"><h2 class="lede-h">今日核心判断</h2><div class="lede"><ol class="core"><li>破密传闻落地为一组可核对的数学结果：Anthropic 公开四篇格密码论文及 Lean 形式化证明，核心是一个攻击部分 Module-LWE、Ring-LWE 问题的量子准多项式时间算法。对现行 ML-KEM、ML-DSA 远不实用，与 RSA 无关；密码学家审查组建议继续向后量子密码迁移。</li><li>Anthropic 把下一代模型预训练推迟至少六周到明年 1 月，并试行“新前沿模型训练完成后 14 天内不用于提升后续模型能力”，同时提出五条立法原则，包括限制完全递归自我改进的“限速”。</li><li>OpenAI 同日发文，主张为超级智能设定“随时间调整的能力上限”，并以困惑度作为共享阈值的基础，但没有提出执行机制。两家头部实验室同一天公开谈论放慢节奏，但具体承诺差距明显。</li></ol></div></section>
+<section id="sec-2" class="sec sec-main"><header class="sechead"><h2>重点消息</h2><span class="secmeta">3 条</span></header><article class="story" id="story-1">
+  <div class="kicker"><span class="num">重点 · 1</span><span class="tag t-off">官方/一手</span></div>
+  <h3>Anthropic 公开格密码量子攻击结果</h3>
+  <ul class="facts"><li>Anthropic 11 月 30 日在其 formal-math 代码库发布四篇格问题论文及 Lean 4 形式化。说明文件称，这些结果由一个内部研究用 Claude 模型发现，形式化证明也由 AI 模型编写；主定理共 132 条，经 Comparator 校验，只依赖 Lean 的三条标准公理。</li><li>论文一给出针对 2 的幂次分圆环上固定秩模格的量子准多项式时间算法，可求解搜索版 Module-LWE。说明文件明确写道：结果是渐近的，对 ML-KEM、ML-DSA 的参数集不实用。</li><li>密码学家审查组 CIRG 同日发布首份声明：Anthropic 11 月 16 日已向部分成员通报；新攻击用于 NIST 结构化格标准时，所需计算量远超已知最佳攻击，规模“天文级”，即便 2 的 1000 次方量子运算也远低于其对最小参数集的成本；Anthropic 未发现经典攻击改进，也未发现对非结构化格的量子攻击改进，其他结果反而强化了非结构化格的理论基础。</li><li>NPR 援引三名审阅过论文的研究者称，这在理论上出人意料，但目前不构成威胁，也不影响 RSA。此前流传的 RSA-2048 被破说法没有证据支持。</li></ul><div class="ctx"><span class="lbl">为什么重要</span><p>这是 AI 系统在密码分析基础理论上取得、并附机器可查证明的结果。CIRG 判断算法很可能在近期被改进，关键是改进后能否降到实用规模。【分析】</p></div><div class="ctx"><span class="lbl">疑点</span><p>ML-KEM 靠增大秩提升安全级别、环的次数固定为 256，而加速主要随次数增长体现，这使现行参数暂时受益。</p></div><div class="ctx next"><span class="lbl">看点</span><p>NIST 是否加快标准化基于不同数学基础的公钥方案；外界对 Lean 陈述与论文是否一致的独立审阅。</p></div>
+  <p class="sources"><span>来源</span><a href="https://github.com/anthropics/formal-math/tree/main/lattices" rel="noopener">Anthropic（GitHub）</a> · <a href="https://cirg.org/statements/1/" rel="noopener">CIRG</a> · <a href="https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption" rel="noopener">NPR</a></p>
+</article><article class="story" id="story-2">
+  <div class="kicker"><span class="num">重点 · 2</span><span class="tag t-off">官方/一手</span></div>
+  <h3>Anthropic 推迟下一代预训练并试行 14 天等待期</h3>
+  <ul class="facts"><li>Amodei 11 月 30 日发表《我们必须为前沿定速》第二篇。下一代模型预训练从 11 月推迟至少六周到 1 月，主要为加强模型权重安全和对齐质量；他称并非因发生安全事故，若 1 月时进展不达标还会继续推迟。较小规模的内部研发未暂停。</li><li>已陆续把数十名、并正再把逾百名强化学习、预训练和推理团队的技术人员调往对齐、安全、监控与防护；已建高度受限的计算集群，用于最敏感模型的训练和推理；称已发现并修复内部系统逾 1.8 万个安全问题。</li><li>此前已为改进滥用分类器暂停新前沿模型的全面发布，也推迟了一款前沿模型的全面内部部署。</li><li>立法建议五条：风险评估（覆盖训练和内部部署）、政府或第三方强制测试与审计、嵌入式评估员、防止完全递归自我改进的限速（建议 60–90 天等待期）、为前沿定速。Anthropic 自身先试行 14 天。</li></ul><div class="ctx"><span class="lbl">为什么重要</span><p>前沿实验室给“不让新模型立即参与下一代研发”设定了可核对的天数，也直接影响其下一代模型的上市时间。【分析】</p></div><div class="ctx"><span class="lbl">疑点</span><p>14 天远短于其建议的 60 天以上；LawAI 的 Bullock 等批评者指出，Anthropic 过去的游说立场与文中主张不一致。</p></div>
+  <p class="sources"><span>来源</span><a href="https://darioamodei.com/post/we-must-pace-the-frontier-part-2" rel="noopener">Dario Amodei</a> · <a href="https://www.investing.com/news/stock-market-news/anthropic-to-adopt-waiting-period-before-using-frontier-ai-to-improve-future-ai-models-5056133" rel="noopener">路透（Investing.com 转载）</a> · <a href="https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/" rel="noopener">TechCrunch</a></p>
+</article><article class="story" id="story-3">
+  <div class="kicker"><span class="num">重点 · 3</span><span class="tag t-off">官方/一手</span></div>
+  <h3>OpenAI 提出超级智能“能力上限”原则</h3>
+  <ul class="facts"><li>Altman、Brockman 11 月 30 日联名发文，提出两条原则：超级智能相对人类的聪明程度应有随安全技术进展调整的上限；跨越每一级能力阈值前须证明防护到位。</li><li>文中称困惑度配合其他评测，是建立共享阈值最可行的基础，首个阈值应以“可监控性”为准；OpenAI 将公开其困惑度随时间的变化。文中还披露，9 月曾暂停最强模型的训练与评测以开展安全工作。</li><li>TechCrunch 指出，文章未提出任何执行机制，也未提政府角色；所公布的困惑度数据来自内部代码库，外界无法核验。</li></ul><div class="ctx"><span class="lbl">为什么重要</span><p>困惑度跨实验室难以比较，若被当作监管阈值，测量方法本身会成为争议焦点。【分析】</p></div>
+  <p class="sources"><span>来源</span><a href="https://openai.com/index/people-must-remain-in-control-of-the-future" rel="noopener">OpenAI</a> · <a href="https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/" rel="noopener">TechCrunch</a></p>
+</article></section>
+<section id="sec-3" class="sec sec-signal"><header class="sechead"><h2>早期信号</h2><span class="secmeta">1 条</span></header><article class="story" id="story-4">
+  <div class="kicker"><span class="num">信号 · 1</span><span class="tag t-paywall">付费报道·二手转述</span></div>
+  <h3>英伟达 GPU 租赁价格据报下跌两成以上</h3>
+  <div class="plain"><ul class="facts"><li>The Information 11 月 30 日报道（仅读到标题与摘要）：在美国限制中国远程访问算力的背景下，GPU 服务器卖家提供更快交付和折扣，部分多年期英伟达 GPU 租赁价格近几周下跌 20% 以上。</li><li>Techmeme（<a href="https://www.techmeme.com/261130/p43#a261130p43" rel="noopener">摘要）</a></li></ul></div>
+  
+</article></section>
+<section id="sec-4" class="sec sec-brief"><header class="sechead"><h2>简讯</h2><span class="secmeta"></span></header><ul class="plainlist"><li>英伟达宣布扩大国家安全与出口管制合规计划：要求境外新兴云服务商使用可核验芯片身份和位置的 Fleet Intelligence，在全球执行美国商务部远程访问新规，新设直接向首席执行官汇报的首席合规官等职位。<a href="https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs" rel="noopener">英伟达</a></li><li>SpaceXSI 把 Cursor 并入 Grok Build 品牌：桌面应用改名并重写智能体窗口，终端工具改用 Cursor 的智能体框架并支持第三方模型；12 月 7 日起在 Slack、GitHub 中需改为 @Build 唤起。<a href="https://grok.com/news/cursor-is-now-grok-build" rel="noopener">Grok</a></li><li>AWS 在 re:Invent 首日发布面向人与智能体协作的 Quick Docs、Sheets、Slides，文档 12 月起预览，表格和演示 2027 年 1 月起预览。The <a href="https://www.thestack.technology/re-invent-day-1-aws-wants-a-bite-of-microsoft-office-neptune-gives-agents-baby-graphs-and-more/" rel="noopener">Stack</a></li><li>谷歌推出新设置，用户可保留搜索服务历史，同时选择不让未来的搜索、地图、购物活动用于训练生成式模型，未来几个月全球推出。<a href="https://blog.google/products-and-platforms/products/search/search-services-history-controls/" rel="noopener">谷歌</a></li><li>Molecule.one 与谷歌把 Gemini 4 Argon 接入自动化实验室，一个月内由 AI 提出并执行一项单锅骨架编辑反应，人类仍需纠正配料冲突和文献误读。<a href="https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/" rel="noopener">TechCrunch</a></li><li>Mistral 开源 12 亿参数的多模态嵌入模型 Clipstral，支持图像、视频与多语言文本检索。<a href="https://mistral.ai/news/mistral-multimodal-embed/" rel="noopener">Mistral</a></li></ul></section>
+<section id="sec-5" class="sec sec-update"><header class="sechead"><h2>更新与纠错</h2><span class="secmeta"></span></header><ul class="plainlist"><li>11-30 报道的 CIRG 与破密传闻：CIRG 已发布首份声明，Anthropic 同日公开论文与形式化证明，内容是针对结构化格的理论性量子攻击，传闻中的 RSA-2048 被破未获证实，详见今日重点消息。</li><li>11-30 报道的 DeepMind 负责人谈“自我改进”：Amodei 今日文章称 AI 尚不能在无人参与下自主构建后继模型，但“可能在不久的将来”做到，并主张对此限速，可与谷歌方面表述对照阅读。</li></ul></section>
+<section id="sec-6" class="sec sec-practice"><header class="sechead"><h2>实务观察</h2><span class="secmeta"></span></header><ul class="plainlist"><li>正在部署后量子密码的团队：按 CIRG 建议继续迁移，不要因此推迟；在应用可承受范围内选择最高安全级别，并采用与不同数学基础方案组合的混合方案，保留快速替换算法的能力。</li><li>使用 Cursor 集成的团队：12 月 7 日前把 Slack、GitHub 中的 @Cursor 调用改为 @Build；命令行和接口自动化据称不受影响。</li></ul></section>
+    <footer>
+      <p class="notes"><b>本期说明</b>截至 2026-12-01 07:50（Asia/Shanghai）｜窗口：自上期 2026-11-30 07:50 起约 24 小时｜访问限制：The Information 原文付费，仅读到标题与摘要；路透原站未能直接读取，依据转载；36氪需安全验证、字节 Seed 博客 404、Qwen 研究页与 MiniMax 新闻页无正文，未能读取；未穷尽全网。</p>
+      <details><summary>证据标签怎么读</summary><ul class="legend">
+        <li><span class="tag t-off">官方/一手</span> 可核对的一手材料；<span class="tag t-cross">独立交叉确认</span> 多个独立信源分别证实</li>
+        <li><span class="tag t-media">媒体报道</span> 原创媒体报道；<span class="tag t-paywall">付费报道·二手转述</span> 原文付费，只读到转述</li>
+        <li><span class="tag t-rumor">推断/传闻</span> 早期信号或传闻；<span class="tag t-an">分析</span> 分析与推断，不是事实</li></ul></details>
+      <p class="pn"><a class="pn-prev" href="/ai/2026-11-30.html">← 上一期 11月30日</a><a href="/2026/2026-11-30.html">最新综合简报</a><a class="pn-next"></a></p>
+      <aside class="sub sub-slim" aria-label="订阅"><p><b>每个工作日一期。</b>用 RSS 阅读器订阅，新一期自动送达。</p><div class="sub-act"><a class="sub-rss" href="/feed.xml"><svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true"><circle cx="3.5" cy="12.5" r="1.6" fill="currentColor"/><path d="M2 7.2a6.8 6.8 0 0 1 6.8 6.8M2 2.6A11.4 11.4 0 0 1 13.4 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>RSS / Atom 订阅</a></div></aside>
+    </footer>
+  </main>
+</div>
+<footer class="hm-foot site-foot"><div class="sf-row"><span>jianbao.space</span><nav class="sf-links" aria-label="站点"><a href="/">每日简报</a><a href="/ai/">AI 日报</a><a href="/about.html">关于</a><a href="/corrections.html">更正记录</a><a href="/feed.xml">订阅</a></nav></div><p class="sf-disc">摘要为本站原创编写，链接指向原始来源；不转载付费内容。仅供阅读参考，不构成投资建议；抗衰老栏目不构成医疗建议。</p></footer>
+</body>
+</html>
