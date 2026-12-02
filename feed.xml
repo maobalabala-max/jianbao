@@ -9,6 +9,15 @@
   <author><name>每日简报</name></author>
   <icon>https://jianbao.space/favicon-32.png</icon>
   <entry>
+    <title>每日简报 · 2026年12月2日</title>
+    <link rel="alternate" type="text/html" href="https://jianbao.space/2026/2026-12-02.html"/>
+    <id>https://jianbao.space/2026/2026-12-02.html</id>
+    <published>2026-12-02T08:00:00+08:00</published>
+    <updated>2026-12-02T08:00:00+08:00</updated>
+    <category term="每日简报"/>
+    <summary>亚马逊发布万亿参数开放模型，英伟达Rubin上云并与Cerebras分拆推理；加拿大出口许可系统遭AI辅助入侵；无限层铜氧化物实现空穴掺杂超导；助听干预未延缓衰弱。</summary>
+  </entry>
+  <entry>
     <title>AI 前沿情报日报｜2026-12-02</title>
     <link rel="alternate" type="text/html" href="https://jianbao.space/ai/2026-12-02.html"/>
     <id>https://jianbao.space/ai/2026-12-02.html</id>
@@ -268,14 +277,5 @@
     <updated>2026-11-12T08:00:00+08:00</updated>
     <category term="AI 前沿情报日报"/>
     <summary>英伟达危机急剧升级：据《华尔街日报》，董事会正准备罢免黄仁勋，最早于美国时间 11 日开会；《纽约时报》同日报道他与一名直属下级高管有婚外关系。英伟达尚未公布任何决定。 OpenAI 三季度收入首次达到约 100 亿美元，环比增长约五成，…</summary>
-  </entry>
-  <entry>
-    <title>每日简报 · 2026年11月11日</title>
-    <link rel="alternate" type="text/html" href="https://jianbao.space/2026/2026-11-11.html"/>
-    <id>https://jianbao.space/2026/2026-11-11.html</id>
-    <published>2026-11-11T08:00:00+08:00</published>
-    <updated>2026-11-11T08:00:00+08:00</updated>
-    <category term="每日简报"/>
-    <summary>Anthropic 启动 IPO 路演并锁定 1.7 吉瓦燃气发电；谷歌用 agent 形式化验证 Signal 协议；法国把冷柜攻击归于伊朗；新实验显示地核可能比想象的冷。</summary>
   </entry>
 </feed>
