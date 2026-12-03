@@ -5,9 +5,18 @@
   <id>https://jianbao.space/</id>
   <link rel="alternate" type="text/html" href="https://jianbao.space/"/>
   <link rel="self" type="application/atom+xml" href="https://jianbao.space/feed.xml"/>
-  <updated>2026-12-03T08:00:00+08:00</updated>
+  <updated>2026-12-04T08:00:00+08:00</updated>
   <author><name>每日简报</name></author>
   <icon>https://jianbao.space/favicon-32.png</icon>
+  <entry>
+    <title>AI 前沿情报日报｜2026-12-04</title>
+    <link rel="alternate" type="text/html" href="https://jianbao.space/ai/2026-12-04.html"/>
+    <id>https://jianbao.space/ai/2026-12-04.html</id>
+    <published>2026-12-04T08:00:00+08:00</published>
+    <updated>2026-12-04T08:00:00+08:00</updated>
+    <category term="AI 前沿情报日报"/>
+    <summary>AI 破密风波继续升级：九家科技公司联署支持美国政府的后量子迁移指引，Cloudflare 把全面后量子的目标从 2029 年提前到 2027 年；英国《金融时报》称触发 NSA 警报的是 OpenAI 和 Anthropic 私下披露的…</summary>
+  </entry>
   <entry>
     <title>每日简报 · 2026年12月3日</title>
     <link rel="alternate" type="text/html" href="https://jianbao.space/2026/2026-12-03.html"/>
@@ -268,14 +277,5 @@
     <updated>2026-11-13T08:00:00+08:00</updated>
     <category term="每日简报"/>
     <summary>黄仁勋辞去英伟达 CEO，对华芯片执法压力随之上升；微软 365 大面积故障，基底神经节细胞图谱发布。</summary>
-  </entry>
-  <entry>
-    <title>AI 前沿情报日报｜2026-11-13</title>
-    <link rel="alternate" type="text/html" href="https://jianbao.space/ai/2026-11-13.html"/>
-    <id>https://jianbao.space/ai/2026-11-13.html</id>
-    <published>2026-11-13T08:00:00+08:00</published>
-    <updated>2026-11-13T08:00:00+08:00</updated>
-    <category term="AI 前沿情报日报"/>
-    <summary>黄仁勋辞去英伟达 CEO 和董事职务，即时生效；CFO Colette Kress 任临时 CEO，董事会首次设立主席。英伟达称产品路线和客户承诺不受影响，但公司没有现成的接班人。 谷歌发布 Gemini 4 Hydrogen，定位快速执…</summary>
   </entry>
 </feed>
