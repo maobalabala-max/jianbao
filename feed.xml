@@ -9,6 +9,15 @@
   <author><name>每日简报</name></author>
   <icon>https://jianbao.space/favicon-32.png</icon>
   <entry>
+    <title>每日简报 · 2026年12月4日</title>
+    <link rel="alternate" type="text/html" href="https://jianbao.space/2026/2026-12-04.html"/>
+    <id>https://jianbao.space/2026/2026-12-04.html</id>
+    <published>2026-12-04T08:00:00+08:00</published>
+    <updated>2026-12-04T08:00:00+08:00</updated>
+    <category term="每日简报"/>
+    <summary>科技公司联署加速后量子迁移，比特币跌至两年低点；DeepSeek为前沿模型设开源门槛；欧盟初步认定Meta违反数字服务法；中国科大实现超导纠错逻辑门。</summary>
+  </entry>
+  <entry>
     <title>AI 前沿情报日报｜2026-12-04</title>
     <link rel="alternate" type="text/html" href="https://jianbao.space/ai/2026-12-04.html"/>
     <id>https://jianbao.space/ai/2026-12-04.html</id>
@@ -268,14 +277,5 @@
     <updated>2026-11-16T08:00:00+08:00</updated>
     <category term="AI 前沿情报日报"/>
     <summary>OpenAI 上线 ChatGPT Wallet：dots agent 可代为完成购物支付，但每笔需用户核对商品、金额和卡片并做生物识别；卡号以支付网络代币替代，目前仅限美国 ChatGPT Pro 用户。 OpenAI 开设科学博客，首…</summary>
-  </entry>
-  <entry>
-    <title>每日简报 · 2026年11月13日</title>
-    <link rel="alternate" type="text/html" href="https://jianbao.space/2026/2026-11-13.html"/>
-    <id>https://jianbao.space/2026/2026-11-13.html</id>
-    <published>2026-11-13T08:00:00+08:00</published>
-    <updated>2026-11-13T08:00:00+08:00</updated>
-    <category term="每日简报"/>
-    <summary>黄仁勋辞去英伟达 CEO，对华芯片执法压力随之上升；微软 365 大面积故障，基底神经节细胞图谱发布。</summary>
   </entry>
 </feed>
