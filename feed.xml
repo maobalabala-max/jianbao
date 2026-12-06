@@ -5,9 +5,18 @@
   <id>https://jianbao.space/</id>
   <link rel="alternate" type="text/html" href="https://jianbao.space/"/>
   <link rel="self" type="application/atom+xml" href="https://jianbao.space/feed.xml"/>
-  <updated>2026-12-04T08:00:00+08:00</updated>
+  <updated>2026-12-07T08:00:00+08:00</updated>
   <author><name>每日简报</name></author>
   <icon>https://jianbao.space/favicon-32.png</icon>
+  <entry>
+    <title>AI 前沿情报日报｜2026-12-07</title>
+    <link rel="alternate" type="text/html" href="https://jianbao.space/ai/2026-12-07.html"/>
+    <id>https://jianbao.space/ai/2026-12-07.html</id>
+    <published>2026-12-07T08:00:00+08:00</published>
+    <updated>2026-12-07T08:00:00+08:00</updated>
+    <category term="AI 前沿情报日报"/>
+    <summary>破密风波从传闻变成两家实验室的书面确认：OpenAI 与 Anthropic 联合声明，测试未发布模型时各自发现互联网常用密码的数学弱点，不影响 NIST 后量子标准；路透随后报道，NSA 正考虑要求相关研究人员持有安全许可、并对重大破密…</summary>
+  </entry>
   <entry>
     <title>每日简报 · 2026年12月4日</title>
     <link rel="alternate" type="text/html" href="https://jianbao.space/2026/2026-12-04.html"/>
@@ -268,14 +277,5 @@
     <updated>2026-11-16T08:00:00+08:00</updated>
     <category term="每日简报"/>
     <summary>OpenAI 让 agent 开始代为付款，意大利以 8.05 亿欧元重罚 Meta 读取相册；苹果 HomeView 开售但暂不进欧盟，人体研究显示衰老会减弱睡眠中的脑脊液波动。</summary>
-  </entry>
-  <entry>
-    <title>AI 前沿情报日报｜2026-11-16</title>
-    <link rel="alternate" type="text/html" href="https://jianbao.space/ai/2026-11-16.html"/>
-    <id>https://jianbao.space/ai/2026-11-16.html</id>
-    <published>2026-11-16T08:00:00+08:00</published>
-    <updated>2026-11-16T08:00:00+08:00</updated>
-    <category term="AI 前沿情报日报"/>
-    <summary>OpenAI 上线 ChatGPT Wallet：dots agent 可代为完成购物支付，但每笔需用户核对商品、金额和卡片并做生物识别；卡号以支付网络代币替代，目前仅限美国 ChatGPT Pro 用户。 OpenAI 开设科学博客，首…</summary>
   </entry>
 </feed>
