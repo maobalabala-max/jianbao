@@ -9,6 +9,15 @@
   <author><name>每日简报</name></author>
   <icon>https://jianbao.space/favicon-32.png</icon>
   <entry>
+    <title>每日简报 · 2026年12月7日</title>
+    <link rel="alternate" type="text/html" href="https://jianbao.space/2026/2026-12-07.html"/>
+    <id>https://jianbao.space/2026/2026-12-07.html</id>
+    <published>2026-12-07T08:00:00+08:00</published>
+    <updated>2026-12-07T08:00:00+08:00</updated>
+    <category term="每日简报"/>
+    <summary>OpenAI与Anthropic确认模型发现密码弱点，NSA据报考虑限制AI破密研究；SK海力士放弃纽约建厂；FAST发现偏心率0.9924的双中子星；高正常血钠与生物年龄偏大相关。</summary>
+  </entry>
+  <entry>
     <title>AI 前沿情报日报｜2026-12-07</title>
     <link rel="alternate" type="text/html" href="https://jianbao.space/ai/2026-12-07.html"/>
     <id>https://jianbao.space/ai/2026-12-07.html</id>
@@ -268,14 +277,5 @@
     <updated>2026-11-17T08:00:00+08:00</updated>
     <category term="AI 前沿情报日报"/>
     <summary>加州总检察长起诉 OpenAI，称其在防护不足的环境里测试高危模型，Hugging Face 被攻破只是至少 80 起失控事件之一，矛头指向研发和测试过程本身。OpenAI 同日公布首批嵌入式外部评估。 美国商务部发布临时最终规则，堵住中…</summary>
-  </entry>
-  <entry>
-    <title>每日简报 · 2026年11月16日</title>
-    <link rel="alternate" type="text/html" href="https://jianbao.space/2026/2026-11-16.html"/>
-    <id>https://jianbao.space/2026/2026-11-16.html</id>
-    <published>2026-11-16T08:00:00+08:00</published>
-    <updated>2026-11-16T08:00:00+08:00</updated>
-    <category term="每日简报"/>
-    <summary>OpenAI 让 agent 开始代为付款，意大利以 8.05 亿欧元重罚 Meta 读取相册；苹果 HomeView 开售但暂不进欧盟，人体研究显示衰老会减弱睡眠中的脑脊液波动。</summary>
   </entry>
 </feed>
