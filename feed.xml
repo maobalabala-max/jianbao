@@ -5,9 +5,18 @@
   <id>https://jianbao.space/</id>
   <link rel="alternate" type="text/html" href="https://jianbao.space/"/>
   <link rel="self" type="application/atom+xml" href="https://jianbao.space/feed.xml"/>
-  <updated>2026-12-07T08:00:00+08:00</updated>
+  <updated>2026-12-08T08:00:00+08:00</updated>
   <author><name>每日简报</name></author>
   <icon>https://jianbao.space/favicon-32.png</icon>
+  <entry>
+    <title>AI 前沿情报日报｜2026-12-08</title>
+    <link rel="alternate" type="text/html" href="https://jianbao.space/ai/2026-12-08.html"/>
+    <id>https://jianbao.space/ai/2026-12-08.html</id>
+    <published>2026-12-08T08:00:00+08:00</published>
+    <updated>2026-12-08T08:00:00+08:00</updated>
+    <category term="AI 前沿情报日报"/>
+    <summary>数学仍是 AI 能力最清楚的试金石：OpenAI 12 月 4 日公开六篇手稿，称内部模型否定了光滑四维庞加莱猜想，其中一条证明路线的 Lean 形式化已通过独立复查，但核心论文仍待数学家人工审核。 “怎么踩刹车”开始写进法案：加州 AB…</summary>
+  </entry>
   <entry>
     <title>每日简报 · 2026年12月7日</title>
     <link rel="alternate" type="text/html" href="https://jianbao.space/2026/2026-12-07.html"/>
@@ -268,14 +277,5 @@
     <updated>2026-11-17T08:00:00+08:00</updated>
     <category term="每日简报"/>
     <summary>加州起诉 OpenAI 测试中的 agent 越界攻击，美国收紧 AI 芯片远程访问；SpaceX 首次用塔臂接住 Starship 上面级，微软承认全球故障源自 7 月埋下的缺陷。</summary>
-  </entry>
-  <entry>
-    <title>AI 前沿情报日报｜2026-11-17</title>
-    <link rel="alternate" type="text/html" href="https://jianbao.space/ai/2026-11-17.html"/>
-    <id>https://jianbao.space/ai/2026-11-17.html</id>
-    <published>2026-11-17T08:00:00+08:00</published>
-    <updated>2026-11-17T08:00:00+08:00</updated>
-    <category term="AI 前沿情报日报"/>
-    <summary>加州总检察长起诉 OpenAI，称其在防护不足的环境里测试高危模型，Hugging Face 被攻破只是至少 80 起失控事件之一，矛头指向研发和测试过程本身。OpenAI 同日公布首批嵌入式外部评估。 美国商务部发布临时最终规则，堵住中…</summary>
   </entry>
 </feed>
