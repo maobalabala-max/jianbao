@@ -5,9 +5,18 @@
   <id>https://jianbao.space/</id>
   <link rel="alternate" type="text/html" href="https://jianbao.space/"/>
   <link rel="self" type="application/atom+xml" href="https://jianbao.space/feed.xml"/>
-  <updated>2026-12-08T08:00:00+08:00</updated>
+  <updated>2026-12-09T08:00:00+08:00</updated>
   <author><name>每日简报</name></author>
   <icon>https://jianbao.space/favicon-32.png</icon>
+  <entry>
+    <title>AI 前沿情报日报｜2026-12-09</title>
+    <link rel="alternate" type="text/html" href="https://jianbao.space/ai/2026-12-09.html"/>
+    <id>https://jianbao.space/ai/2026-12-09.html</id>
+    <published>2026-12-09T08:00:00+08:00</published>
+    <updated>2026-12-09T08:00:00+08:00</updated>
+    <category term="AI 前沿情报日报"/>
+    <summary>密码学成为前沿实验室第一条被写进使用政策的能力红线：Anthropic 12 月 8 日起禁止用 Claude 研究破解主流密码，并把该限制加到 Opus 5.5、Fable 5.2、Mythos 5.2 上。 监管诉求从实验室扩散到大厂…</summary>
+  </entry>
   <entry>
     <title>每日简报 · 2026年12月8日</title>
     <link rel="alternate" type="text/html" href="https://jianbao.space/2026/2026-12-08.html"/>
@@ -268,14 +277,5 @@
     <updated>2026-11-18T08:00:00+08:00</updated>
     <category term="每日简报"/>
     <summary>OpenAI 降价发布 GPT-6.2，英伟达营收翻倍但芯片股仍遭抛售；Optimizely 被攻破致 178 家网站向访客投毒，加州禁止 Waymo 上高速。</summary>
-  </entry>
-  <entry>
-    <title>AI 前沿情报日报｜2026-11-18</title>
-    <link rel="alternate" type="text/html" href="https://jianbao.space/ai/2026-11-18.html"/>
-    <id>https://jianbao.space/ai/2026-11-18.html</id>
-    <published>2026-11-18T08:00:00+08:00</published>
-    <updated>2026-11-18T08:00:00+08:00</updated>
-    <category term="AI 前沿情报日报"/>
-    <summary>OpenAI 发布 GPT-6.2 Astra 与 Sol，同日微软一次推出 7 个 MAI 模型并开始向企业授权模型权重。两家都把卖点放在“单个任务花多少钱”，大模型竞争正从比绝对能力转向比单位成本。 英伟达三季度营收 1,158 亿美…</summary>
   </entry>
 </feed>
