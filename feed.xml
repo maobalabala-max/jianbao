@@ -9,6 +9,15 @@
   <author><name>每日简报</name></author>
   <icon>https://jianbao.space/favicon-32.png</icon>
   <entry>
+    <title>每日简报 · 2026年12月9日</title>
+    <link rel="alternate" type="text/html" href="https://jianbao.space/2026/2026-12-09.html"/>
+    <id>https://jianbao.space/2026/2026-12-09.html</id>
+    <published>2026-12-09T08:00:00+08:00</published>
+    <updated>2026-12-09T08:00:00+08:00</updated>
+    <category term="每日简报"/>
+    <summary>欧盟把 AWS 与 Azure 列为首批云守门人，三星 144.6 亿美元收购数据中心散热商，丹麦 RCT 显示运动、NR、限时进食各管各的。</summary>
+  </entry>
+  <entry>
     <title>AI 前沿情报日报｜2026-12-09</title>
     <link rel="alternate" type="text/html" href="https://jianbao.space/ai/2026-12-09.html"/>
     <id>https://jianbao.space/ai/2026-12-09.html</id>
@@ -268,14 +277,5 @@
     <updated>2026-11-19T08:00:00+08:00</updated>
     <category term="AI 前沿情报日报"/>
     <summary>OpenAI 公开内部测算：编码 agent 不经人工干预完成 2–4 小时研究任务的成功率，从 3 月的 23% 升到 10 月的 46%；同日称模型改写的电路已用进自研芯片和 AMD 芯片。AI 参与 AI 研发与芯片设计的证据在变具…</summary>
-  </entry>
-  <entry>
-    <title>每日简报 · 2026年11月18日</title>
-    <link rel="alternate" type="text/html" href="https://jianbao.space/2026/2026-11-18.html"/>
-    <id>https://jianbao.space/2026/2026-11-18.html</id>
-    <published>2026-11-18T08:00:00+08:00</published>
-    <updated>2026-11-18T08:00:00+08:00</updated>
-    <category term="每日简报"/>
-    <summary>OpenAI 降价发布 GPT-6.2，英伟达营收翻倍但芯片股仍遭抛售；Optimizely 被攻破致 178 家网站向访客投毒，加州禁止 Waymo 上高速。</summary>
   </entry>
 </feed>
