@@ -5,9 +5,18 @@
   <id>https://jianbao.space/</id>
   <link rel="alternate" type="text/html" href="https://jianbao.space/"/>
   <link rel="self" type="application/atom+xml" href="https://jianbao.space/feed.xml"/>
-  <updated>2026-12-09T08:00:00+08:00</updated>
+  <updated>2026-12-10T08:00:00+08:00</updated>
   <author><name>每日简报</name></author>
   <icon>https://jianbao.space/favicon-32.png</icon>
+  <entry>
+    <title>AI 前沿情报日报｜2026-12-10</title>
+    <link rel="alternate" type="text/html" href="https://jianbao.space/ai/2026-12-10.html"/>
+    <id>https://jianbao.space/ai/2026-12-10.html</id>
+    <published>2026-12-10T08:00:00+08:00</published>
+    <updated>2026-12-10T08:00:00+08:00</updated>
+    <category term="AI 前沿情报日报"/>
+    <summary>OpenAI 披露一个未命名内部模型：在没见过的工程仿真任务上，给它更多推理时间，平均得分从 0.26 升到 0.52，而公开的 Astra 只在 0.21–0.25 之间。这是今天最值得跟踪的能力信号，但缺少模型名称和对照细节。 企业智…</summary>
+  </entry>
   <entry>
     <title>每日简报 · 2026年12月9日</title>
     <link rel="alternate" type="text/html" href="https://jianbao.space/2026/2026-12-09.html"/>
@@ -268,14 +277,5 @@
     <updated>2026-11-19T08:00:00+08:00</updated>
     <category term="每日简报"/>
     <summary>OpenAI 量化 AI 加速自身研发，Anthropic 以高于区间的价格上市；量子位置验证首次不靠可信硬件，口服阿尔茨海默病药现三期信号。</summary>
-  </entry>
-  <entry>
-    <title>AI 前沿情报日报｜2026-11-19</title>
-    <link rel="alternate" type="text/html" href="https://jianbao.space/ai/2026-11-19.html"/>
-    <id>https://jianbao.space/ai/2026-11-19.html</id>
-    <published>2026-11-19T08:00:00+08:00</published>
-    <updated>2026-11-19T08:00:00+08:00</updated>
-    <category term="AI 前沿情报日报"/>
-    <summary>OpenAI 公开内部测算：编码 agent 不经人工干预完成 2–4 小时研究任务的成功率，从 3 月的 23% 升到 10 月的 46%；同日称模型改写的电路已用进自研芯片和 AMD 芯片。AI 参与 AI 研发与芯片设计的证据在变具…</summary>
   </entry>
 </feed>
