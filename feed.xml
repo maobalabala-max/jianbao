@@ -9,6 +9,15 @@
   <author><name>每日简报</name></author>
   <icon>https://jianbao.space/favicon-32.png</icon>
   <entry>
+    <title>每日简报 · 2026年12月10日</title>
+    <link rel="alternate" type="text/html" href="https://jianbao.space/2026/2026-12-10.html"/>
+    <id>https://jianbao.space/2026/2026-12-10.html</id>
+    <published>2026-12-10T08:00:00+08:00</published>
+    <updated>2026-12-10T08:00:00+08:00</updated>
+    <category term="每日简报"/>
+    <summary>OpenAI 的 Astra 仿真任务得分翻倍却推高整车阻力，英伟达补交季报承认内控缺陷，两篇论文首次证实自由电子与光子纠缠。</summary>
+  </entry>
+  <entry>
     <title>AI 前沿情报日报｜2026-12-10</title>
     <link rel="alternate" type="text/html" href="https://jianbao.space/ai/2026-12-10.html"/>
     <id>https://jianbao.space/ai/2026-12-10.html</id>
@@ -268,14 +277,5 @@
     <updated>2026-11-20T08:00:00+08:00</updated>
     <category term="AI 前沿情报日报"/>
     <summary>美国出口管制开始卡住代工环节：据英国《金融时报》和路透，台积电暂停受影响中国芯片设计公司 16 纳米及以下订单，三星也暂停部分出货，中国自研 AI 芯片的制造通道进一步收窄。 AI 驱动的攻击工具已经打到大机构：欧盟委员会确认遭“AI 生…</summary>
-  </entry>
-  <entry>
-    <title>每日简报 · 2026年11月19日</title>
-    <link rel="alternate" type="text/html" href="https://jianbao.space/2026/2026-11-19.html"/>
-    <id>https://jianbao.space/2026/2026-11-19.html</id>
-    <published>2026-11-19T08:00:00+08:00</published>
-    <updated>2026-11-19T08:00:00+08:00</updated>
-    <category term="每日简报"/>
-    <summary>OpenAI 量化 AI 加速自身研发，Anthropic 以高于区间的价格上市；量子位置验证首次不靠可信硬件，口服阿尔茨海默病药现三期信号。</summary>
   </entry>
 </feed>
