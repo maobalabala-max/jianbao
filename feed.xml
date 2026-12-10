@@ -5,9 +5,18 @@
   <id>https://jianbao.space/</id>
   <link rel="alternate" type="text/html" href="https://jianbao.space/"/>
   <link rel="self" type="application/atom+xml" href="https://jianbao.space/feed.xml"/>
-  <updated>2026-12-10T08:00:00+08:00</updated>
+  <updated>2026-12-11T08:00:00+08:00</updated>
   <author><name>每日简报</name></author>
   <icon>https://jianbao.space/favicon-32.png</icon>
+  <entry>
+    <title>AI 前沿情报日报｜2026-12-11</title>
+    <link rel="alternate" type="text/html" href="https://jianbao.space/ai/2026-12-11.html"/>
+    <id>https://jianbao.space/ai/2026-12-11.html</id>
+    <published>2026-12-11T08:00:00+08:00</published>
+    <updated>2026-12-11T08:00:00+08:00</updated>
+    <category term="AI 前沿情报日报"/>
+    <summary>今天没有新的前沿大模型发布；最实质的两条是能力与安全：OpenAI 展示 GPT-6.2 Astra 能自己写代码，从显微镜原始数据重建蛋白质结构；Anthropic 发现预训练数据本身会带来一部分“自发不对齐”行为。 英伟达在国会听证前…</summary>
+  </entry>
   <entry>
     <title>每日简报 · 2026年12月10日</title>
     <link rel="alternate" type="text/html" href="https://jianbao.space/2026/2026-12-10.html"/>
@@ -268,14 +277,5 @@
     <updated>2026-11-20T08:00:00+08:00</updated>
     <category term="每日简报"/>
     <summary>AI 攻击与 agent 风险开始有人买单：欧盟遭 AI 工具入侵，银行把 agent 损失推给客户；芯片代工重新划线，英特尔拿下 18A 首个外部客户。</summary>
-  </entry>
-  <entry>
-    <title>AI 前沿情报日报｜2026-11-20</title>
-    <link rel="alternate" type="text/html" href="https://jianbao.space/ai/2026-11-20.html"/>
-    <id>https://jianbao.space/ai/2026-11-20.html</id>
-    <published>2026-11-20T08:00:00+08:00</published>
-    <updated>2026-11-20T08:00:00+08:00</updated>
-    <category term="AI 前沿情报日报"/>
-    <summary>美国出口管制开始卡住代工环节：据英国《金融时报》和路透，台积电暂停受影响中国芯片设计公司 16 纳米及以下订单，三星也暂停部分出货，中国自研 AI 芯片的制造通道进一步收窄。 AI 驱动的攻击工具已经打到大机构：欧盟委员会确认遭“AI 生…</summary>
   </entry>
 </feed>
