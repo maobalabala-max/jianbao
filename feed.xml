@@ -9,6 +9,15 @@
   <author><name>每日简报</name></author>
   <icon>https://jianbao.space/favicon-32.png</icon>
   <entry>
+    <title>每日简报 · 2026年12月11日</title>
+    <link rel="alternate" type="text/html" href="https://jianbao.space/2026/2026-12-11.html"/>
+    <id>https://jianbao.space/2026/2026-12-11.html</id>
+    <published>2026-12-11T08:00:00+08:00</published>
+    <updated>2026-12-11T08:00:00+08:00</updated>
+    <category term="每日简报"/>
+    <summary>英伟达拟收紧海外算力所有权，三星与博通的动作显示 AI 基础设施的资金继续流向散热与定制芯片。</summary>
+  </entry>
+  <entry>
     <title>AI 前沿情报日报｜2026-12-11</title>
     <link rel="alternate" type="text/html" href="https://jianbao.space/ai/2026-12-11.html"/>
     <id>https://jianbao.space/ai/2026-12-11.html</id>
@@ -268,14 +277,5 @@
     <updated>2026-11-23T08:00:00+08:00</updated>
     <category term="AI 前沿情报日报"/>
     <summary>AI 在数学上可能已越过标志性门槛：Anthropic 数学家 Levent Alpöge 公布与 Claude 合作得到的黎曼猜想证明，以 1,700 万行 Lean 代码给出；Lean 与 Mathlib 社区已联合声明证明正确，但人…</summary>
-  </entry>
-  <entry>
-    <title>每日简报 · 2026年11月20日</title>
-    <link rel="alternate" type="text/html" href="https://jianbao.space/2026/2026-11-20.html"/>
-    <id>https://jianbao.space/2026/2026-11-20.html</id>
-    <published>2026-11-20T08:00:00+08:00</published>
-    <updated>2026-11-20T08:00:00+08:00</updated>
-    <category term="每日简报"/>
-    <summary>AI 攻击与 agent 风险开始有人买单：欧盟遭 AI 工具入侵，银行把 agent 损失推给客户；芯片代工重新划线，英特尔拿下 18A 首个外部客户。</summary>
   </entry>
 </feed>
