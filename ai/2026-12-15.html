@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI 前沿情报日报｜2026-12-15</title>
+  <!-- site-meta:start -->
+  <meta name="description" content="最重要的变化来自中国开源阵营：DeepSeek 发布 V4.1-Flash-1214 开放权重，主打电脑操作和并行工具调用，并公开把“为自身训练写算子、搭基础设施”列为目标能力，自建了两项内部测评。 OpenAI 同日公开表态“不追求完全…">
+  <link rel="canonical" href="https://jianbao.space/ai/2026-12-15.html">
+  <link rel="alternate" type="application/atom+xml" title="每日简报 · 订阅" href="/feed.xml">
+  <meta property="og:site_name" content="每日简报">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="AI 前沿情报日报｜2026-12-15">
+  <meta property="og:description" content="最重要的变化来自中国开源阵营：DeepSeek 发布 V4.1-Flash-1214 开放权重，主打电脑操作和并行工具调用，并公开把“为自身训练写算子、搭基础设施”列为目标能力，自建了两项内部测评。 OpenAI 同日公开表态“不追求完全…">
+  <meta property="og:url" content="https://jianbao.space/ai/2026-12-15.html">
+  <meta property="og:image" content="https://jianbao.space/icon-512.png">
+  <meta property="article:published_time" content="2026-12-15T08:00:00+08:00">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="AI 前沿情报日报｜2026-12-15">
+  <meta name="twitter:description" content="最重要的变化来自中国开源阵营：DeepSeek 发布 V4.1-Flash-1214 开放权重，主打电脑操作和并行工具调用，并公开把“为自身训练写算子、搭基础设施”列为目标能力，自建了两项内部测评。 OpenAI 同日公开表态“不追求完全…">
+  <!-- site-meta:end -->
+  <meta name="generator" content="ai-daily-v2">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="stylesheet" href="/assets/briefing.css?v=6bc964c5">
+</head>
+<body class="ai-page">
+<nav class="bar" aria-label="导航"><div class="bar-in"><a class="brand" href="/">每日简报</a><div class="chips"><a class="chip c-ai" href="#sec-1">核心判断</a><a class="chip" href="#sec-2">重点<span>5</span></a><a class="chip" href="#sec-3">简讯</a><a class="chip" href="#sec-4">纠错</a><a class="chip" href="#sec-5">实务</a></div><div class="links"><a href="/2026/2026-12-14.html">最新简报</a><a href="/ai/">AI 归档</a><a href="/feed.xml" class="opt">订阅</a></div></div></nav>
+<div class="page">
+  <aside class="rail" aria-label="本页目录"><p class="rail-h">本页目录</p><p class="rail-sec"><a href="#sec-2">重点消息</a></p><ol><li><a href="#story-1">DeepSeek 开源 V4.1-Flash-1214，强化电脑操作与“自我训练”能力</a></li><li><a href="#story-2">OpenAI 称不追求完全递归自我改进，RSI 团队改名</a></li><li><a href="#story-3">美参议员提出法案，商务部可临时叫停前沿模型危险行为</a></li><li><a href="#story-4">OpenAI 推出 Skydive，电脑操作提速约 5 倍</a></li><li><a href="#story-5">谷歌向普通用户推出 Gemini 智能体</a></li></ol><p class="rail-sec"><a href="#sec-3">简讯</a></p><p class="rail-sec"><a href="#sec-4">更新与纠错</a></p><p class="rail-sec"><a href="#sec-5">实务观察</a></p></aside>
+  <main>
+    <header class="mast">
+      <h1><a class="home" href="/ai/">AI 前沿情报日报</a></h1>
+      <p class="meta"><time datetime="2026-12-15">2026年12月15日 周二</time><span>阅读约 6 分钟</span><span>5 条重点</span></p>
+    </header>
+<section id="sec-1" class="core"><h2 class="lede-h">今日核心判断</h2><div class="lede"><ol class="core"><li>最重要的变化来自中国开源阵营：DeepSeek 发布 V4.1-Flash-1214 开放权重，主打电脑操作和并行工具调用，并公开把“为自身训练写算子、搭基础设施”列为目标能力，自建了两项内部测评。</li><li>OpenAI 同日公开表态“不追求完全的递归自我改进”，把名为 RSI 的研究团队改名，并要求安全论证由人署名担责；方向是让能力增长受制于人类能否理解。</li><li>美国参议院出现两党法案，拟让商务部掌握闭源前沿模型（含未发布模型）的信息，并可临时叫停危险行为；开放权重模型被明确排除。</li><li>电脑操作类智能体继续提速：OpenAI 推出 Skydive，谷歌把 Gemini 智能体推向普通用户。</li></ol></div></section>
+<section id="sec-2" class="sec sec-main"><header class="sechead"><h2>重点消息</h2><span class="secmeta">5 条</span></header><article class="story" id="story-1">
+  <div class="kicker"><span class="num">重点 · 1</span><span class="tag t-off">官方/一手</span></div>
+  <h3>DeepSeek 开源 V4.1-Flash-1214，强化电脑操作与“自我训练”能力</h3>
+  <ul class="facts"><li>12 月 14 日 DeepSeek 发布 V4.1-Flash-1214，网页、App 与 API 同步切换，API 调用方式与价格不变；权重以 MIT 许可在 Hugging Face 与魔搭发布，模型卡显示约 7630 亿参数、100 万词元上下文。</li><li>官方更新日志称该模型由英伟达 GPU 与昇腾 950DT 联合训练。</li><li>主要改动是并行工具调用：总输出长度与 10 月版相近，但减少等待工具返回的轮次，缩短端到端耗时；新增后台电脑操作，可接入 DeepSeek Harness、Codex、Claude Code、OpenCode 等框架。</li><li>自报成绩：Terminal-Bench 4.1 为 61.1（10 月版 39.2，GPT 6.2 Sol 61.5，Claude Opus 5.5 66.4）；OSWorld V2.1 离线子集 83.3。官方承认与顶级闭源模型仍有差距。</li><li>官方以“迈向递归自我改进”为题，新建两项内部测评：大规模集群基础设施任务，以及为昇腾 950DT 编写复杂算子；分数只以图表给出，测评未公开。</li></ul><div class="ctx"><span class="lbl">为什么重要</span><p>中国头部实验室公开把“模型参与自身训练”列为发布目标，并用国产芯片算子来衡量。【分析】</p></div><div class="ctx"><span class="lbl">疑点</span><p>内部测评不可复现；与近期多家中国旗舰延迟放权重不同，此次当天开源。</p></div><div class="ctx next"><span class="lbl">看点</span><p>第三方对电脑操作与 Terminal-Bench 成绩的复测。</p></div>
+  <p class="sources"><span>来源</span><a href="https://api-docs.deepseek.com/news/news261214/" rel="noopener">DeepSeek</a> · <a href="https://api-docs.deepseek.com/zh-cn/updates/" rel="noopener">DeepSeek 更新日志</a> · <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214" rel="noopener">Hugging Face</a></p>
+</article><article class="story" id="story-2">
+  <div class="kicker"><span class="num">重点 · 2</span><span class="tag t-off">官方/一手</span></div>
+  <h3>OpenAI 称不追求完全递归自我改进，RSI 团队改名</h3>
+  <ul class="facts"><li>12 月 14 日 OpenAI 对齐负责人 Kai Chen 发文，把“保持人类理解”列为明确目标：宁可接受更慢的进展，也不让人类失去理解与主导能力。</li><li>文章称 OpenAI 不追求完全的递归自我改进（AI 自行设计、训练、采用下一代模型，无人评估）；为避免误解，原名“RSI”的研究团队改名为“Research Intelligence”。</li><li>具体做法：新方法进入大规模训练前，须由人类负责人向相关专家陈述实验证据；安全论证由人署名，负责人须书面声明理解其覆盖范围与防护措施；正在开发衡量研究人员对 AI 辅助研究理解程度的指标。</li><li>文章承认内部已受困于模型产出冗长、难以评估的文字与材料，呼吁行业共建衡量“AI 产出与人类理解差距”的基准，用以决定何时放缓或暂停。</li><li>同日 OpenAI 网站刊出 Dean Ball 个人署名文章，提议用“失控保险”约束实验室内部部署，注明不代表公司立场。</li></ul><div class="ctx"><span class="lbl">为什么重要</span><p>与上周 Anthropic 上调自动化研发风险相呼应，但目前仍是自我约束，没有外部可核查的指标。【分析】</p></div><div class="ctx next"><span class="lbl">看点</span><p>“理解程度”指标何时公布、是否有第三方参与。</p></div>
+  <p class="sources"><span>来源</span><a href="https://openai.com/index/preserving-human-understanding" rel="noopener">OpenAI</a> · <a href="https://openai.com/index/is-insurance-the-answer" rel="noopener">OpenAI（Dean Ball）</a></p>
+</article><article class="story" id="story-3">
+  <div class="kicker"><span class="num">重点 · 3</span><span class="tag t-off">官方/一手</span></div>
+  <h3>美参议员提出法案，商务部可临时叫停前沿模型危险行为</h3>
+  <ul class="facts"><li>12 月 14 日共和党参议员 Banks 与民主党参议员 Andy Kim 提出《前沿模型可见性法案》。</li><li>适用于年收入至少 5 亿美元或前沿模型年投入至少 10 亿美元的闭源开发者；须至少每季度向商务部报告网络安全、内部威胁、权重失窃、事件响应与模型评测，包括未发布模型。</li><li>发现严重国家安全风险须 72 小时内通报；商务部可检查记录与系统，并可发出单次不超过 30 天、可司法复核的临时停止令。</li><li>法案明确不授权商务部监管开放权重模型。</li></ul><div class="ctx"><span class="lbl">为什么重要</span><p>提案把联邦监管从“自愿披露”推进到可临时叫停，且覆盖内部未发布模型。【分析】</p></div><div class="ctx next"><span class="lbl">看点</span><p>能否进入委员会审议，以及白宫态度。</p></div>
+  <p class="sources"><span>来源</span><a href="https://www.banks.senate.gov/news/press-releases/sen-banks-kim-introduce-bill-to-improve-visibility-into-frontier-models/" rel="noopener">Banks 参议员办公室</a> · <a href="https://thehill.com/policy/technology/6279364-banks-kim-ai-bill-commerce/" rel="noopener">The Hill</a></p>
+</article><article class="story" id="story-4">
+  <div class="kicker"><span class="num">重点 · 4</span><span class="tag t-off">官方/一手</span></div>
+  <h3>OpenAI 推出 Skydive，电脑操作提速约 5 倍</h3>
+  <ul class="facts"><li>12 月 14 日上线，macOS 版 ChatGPT 桌面端，面向欧洲经济区、英国和瑞士以外的 Pro 用户及全球 Business Premium 用户。</li><li>改为持续传送桌面实时画面与语音，不再逐张截图；OpenAI 自测在 OSWorld 2.1 上准确率与原有功能相近，单任务约 2 分钟，此前约 11 分钟。</li><li>发送消息、永久删除等操作前会暂停请用户确认；屏幕画面和音频不保存，但安全检查标记异常时可能保留文字记录。</li></ul><div class="ctx"><span class="lbl">为什么重要</span><p>操作速度快到人难以实时盯住，安全检查也必须同步提速。【分析】</p></div>
+  <p class="sources"><span>来源</span><a href="https://openai.com/index/meet-skydive" rel="noopener">OpenAI</a> · <a href="https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use" rel="noopener">The Verge</a></p>
+</article><article class="story" id="story-5">
+  <div class="kicker"><span class="num">重点 · 5</span><span class="tag t-off">官方/一手</span><span class="tag t-media">媒体报道</span></div>
+  <h3>谷歌向普通用户推出 Gemini 智能体</h3>
+  <ul class="facts"><li>12 月 14 日起在美国、加拿大、澳大利亚、韩国上线 Gemini 应用新“Agent”标签，免费；可处理邮件、日程、比价下单，部分市场可代用户打电话给商家。</li><li>发送消息、购物等操作需用户确认；后台网页任务在隔离虚拟机中运行。Gemini Live 同步加入可在挂断后继续执行的任务。</li></ul><div class="ctx"><span class="lbl">为什么重要</span><p>谷歌、OpenAI、Meta 的个人智能体已正面竞争。【分析】</p></div>
+  <p class="sources"><span>来源</span><a href="https://blog.google/intl/en-au/products/explore-get-answers/the-new-gemini-agent-australia/" rel="noopener">Google 澳大利亚</a> · <a href="https://www.investing.com/news/stock-market-news/google-launches-gemini-ai-assistant-to-handle-emails-and-errands-5085732" rel="noopener">路透（经 Investing.com）</a></p>
+</article></section>
+<section id="sec-3" class="sec sec-brief"><header class="sechead"><h2>简讯</h2><span class="secmeta"></span></header><ul class="plainlist"><li>MiniMax 推出 M4 高速版，官方称输出速度为 M4 的 2–3 倍，API 价格翻倍，仅限按量付费。华尔街见闻（<a href="https://longbridge.com/zh-CN/news/308723794" rel="noopener">经长桥）</a></li><li>Perplexity CEO 称公司以 350 亿美元估值完成融资，英伟达大额参与，未披露金额。<a href="https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/" rel="noopener">TechCrunch</a></li><li>据 Politico 披露的诉讼文件，Meta 曾计划数月内购买并扫描多达 2000 万册纸质书用于训练；Meta 称属合理使用。The <a href="https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning" rel="noopener">Verge</a></li><li>韩国政府 12 月 15 日起推出免费的国产模型 AI 服务，进行 16 天公测。路透（经 <a href="https://www.investing.com/news/stock-market-news/south-korea-to-launch-free-homegrown-ai-service-in-challenge-to-foreign-rivals-5084366" rel="noopener">Investing.com）</a></li></ul></section>
+<section id="sec-4" class="sec sec-update"><header class="sechead"><h2>更新与纠错</h2><span class="secmeta"></span></header><ul class="plainlist"><li>12-11 报道的英国 CMA 调查 Meta 限制 WhatsApp 第三方 AI：12 月 14 日 CMA 发出临时措施，要求 Meta 按调查开始前的条件继续允许其他 AI 智能体在 WhatsApp 运行，违规最高可罚全球营业额 5%。英国 <a href="https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp" rel="noopener">CMA</a></li><li>12-09 报道的 NemesIIS 漏洞：路透 12 月 14 日独家称，借助 AI 的攻击者利用该漏洞入侵约 80 个美国政府机构，包括 NASA、能源部和专利局；专利局称影响“非常有限”，安全公司估计潜在受害者超过 300 个。路透（经 <a href="https://www.investing.com/news/economy-news/exclusiveus-space-energy-and-patent-agencies-hit-by-new-ai-hacking-wave-data-shows-5084889" rel="noopener">Investing.com）</a></li></ul></section>
+<section id="sec-5" class="sec sec-practice"><header class="sechead"><h2>实务观察</h2><span class="secmeta"></span></header><ul class="plainlist"><li>仍在运行 IIS 与经典 ASP.NET 的团队：除安装 12 月 8 日的 .NET Framework 更新并重启外，应排查并轮换 ASP.NET 机器密钥与相关凭据，打补丁不能清除已有入侵。</li><li>打算试用 DeepSeek 电脑操作的团队：先在隔离账户或虚拟机中运行，并保留逐个应用授权的默认设置。</li></ul></section>
+    <footer>
+      <p class="notes"><b>本期说明</b>截至 2026-12-15 07:55（Asia/Shanghai）｜窗口：上期（12-14 07:55）以来约 24 小时；美国公司发布按当地日期标注｜访问限制：路透科技栏目页未直接打开，路透内容经 Investing.com 转载核对；The Information 相关文章为付费内容，未采用；Meta AI 博客、36氪、机器之心页面未能逐条核对；MiniMax 高速版依据中文媒体转述与其定价信息；未穷尽全网。</p>
+      <details><summary>证据标签怎么读</summary><ul class="legend">
+        <li><span class="tag t-off">官方/一手</span> 可核对的一手材料；<span class="tag t-cross">独立交叉确认</span> 多个独立信源分别证实</li>
+        <li><span class="tag t-media">媒体报道</span> 原创媒体报道；<span class="tag t-paywall">付费报道·二手转述</span> 原文付费，只读到转述</li>
+        <li><span class="tag t-rumor">推断/传闻</span> 早期信号或传闻；<span class="tag t-an">分析</span> 分析与推断，不是事实</li></ul></details>
+      <p class="pn"><a class="pn-prev" href="/ai/2026-12-14.html">← 上一期 12月14日</a><a href="/2026/2026-12-14.html">最新综合简报</a><a class="pn-next"></a></p>
+      <aside class="sub sub-slim" aria-label="订阅"><p><b>每个工作日一期。</b>用 RSS 阅读器订阅，新一期自动送达。</p><div class="sub-act"><a class="sub-rss" href="/feed.xml"><svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true"><circle cx="3.5" cy="12.5" r="1.6" fill="currentColor"/><path d="M2 7.2a6.8 6.8 0 0 1 6.8 6.8M2 2.6A11.4 11.4 0 0 1 13.4 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>RSS / Atom 订阅</a></div></aside>
+    </footer>
+  </main>
+</div>
+<footer class="hm-foot site-foot"><div class="sf-row"><span>jianbao.space</span><nav class="sf-links" aria-label="站点"><a href="/">每日简报</a><a href="/ai/">AI 日报</a><a href="/about.html">关于</a><a href="/corrections.html">更正记录</a><a href="/feed.xml">订阅</a></nav></div><p class="sf-disc">摘要为本站原创编写，链接指向原始来源；不转载付费内容。仅供阅读参考，不构成投资建议；抗衰老栏目不构成医疗建议。</p></footer>
+</body>
+</html>

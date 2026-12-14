@@ -5,9 +5,18 @@
   <id>https://jianbao.space/</id>
   <link rel="alternate" type="text/html" href="https://jianbao.space/"/>
   <link rel="self" type="application/atom+xml" href="https://jianbao.space/feed.xml"/>
-  <updated>2026-12-14T08:00:00+08:00</updated>
+  <updated>2026-12-15T08:00:00+08:00</updated>
   <author><name>每日简报</name></author>
   <icon>https://jianbao.space/favicon-32.png</icon>
+  <entry>
+    <title>AI 前沿情报日报｜2026-12-15</title>
+    <link rel="alternate" type="text/html" href="https://jianbao.space/ai/2026-12-15.html"/>
+    <id>https://jianbao.space/ai/2026-12-15.html</id>
+    <published>2026-12-15T08:00:00+08:00</published>
+    <updated>2026-12-15T08:00:00+08:00</updated>
+    <category term="AI 前沿情报日报"/>
+    <summary>最重要的变化来自中国开源阵营：DeepSeek 发布 V4.1-Flash-1214 开放权重，主打电脑操作和并行工具调用，并公开把“为自身训练写算子、搭基础设施”列为目标能力，自建了两项内部测评。 OpenAI 同日公开表态“不追求完全…</summary>
+  </entry>
   <entry>
     <title>每日简报 · 2026年12月14日</title>
     <link rel="alternate" type="text/html" href="https://jianbao.space/2026/2026-12-14.html"/>
@@ -268,14 +277,5 @@
     <updated>2026-11-24T08:00:00+08:00</updated>
     <category term="每日简报"/>
     <summary>CrowdStrike 拟以约 439 亿美元收购 Zscaler，英伟达恢复黄仁勋职务带动美股反弹；AI 栏看循环架构与自动批准代码，科学栏看连续多肽合成。</summary>
-  </entry>
-  <entry>
-    <title>AI 前沿情报日报｜2026-11-24</title>
-    <link rel="alternate" type="text/html" href="https://jianbao.space/ai/2026-11-24.html"/>
-    <id>https://jianbao.space/ai/2026-11-24.html</id>
-    <published>2026-11-24T08:00:00+08:00</published>
-    <updated>2026-11-24T08:00:00+08:00</updated>
-    <category term="AI 前沿情报日报"/>
-    <summary>循环架构从小模型走到旗舰：智谱发布 750B 的 GLM-5.4，把基座的 28 层循环跑两遍，自称智能水平相当于 2–3T 参数模型；但 750B 模型本身没有公布跑分，API 和权重要等安全评估。 编程智能体从“写代码”走到“批代码”…</summary>
   </entry>
 </feed>
