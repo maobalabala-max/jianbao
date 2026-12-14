@@ -9,6 +9,15 @@
   <author><name>每日简报</name></author>
   <icon>https://jianbao.space/favicon-32.png</icon>
   <entry>
+    <title>每日简报 · 2026年12月14日</title>
+    <link rel="alternate" type="text/html" href="https://jianbao.space/2026/2026-12-14.html"/>
+    <id>https://jianbao.space/2026/2026-12-14.html</id>
+    <published>2026-12-14T08:00:00+08:00</published>
+    <updated>2026-12-14T08:00:00+08:00</updated>
+    <category term="每日简报"/>
+    <summary>OpenAI 把自主工作推到一天，博通 AI 芯片收入涨 245%，ATLAS 逼近希格斯子衰变为缪子。</summary>
+  </entry>
+  <entry>
     <title>AI 前沿情报日报｜2026-12-14</title>
     <link rel="alternate" type="text/html" href="https://jianbao.space/ai/2026-12-14.html"/>
     <id>https://jianbao.space/ai/2026-12-14.html</id>
@@ -268,14 +277,5 @@
     <updated>2026-11-24T08:00:00+08:00</updated>
     <category term="AI 前沿情报日报"/>
     <summary>循环架构从小模型走到旗舰：智谱发布 750B 的 GLM-5.4，把基座的 28 层循环跑两遍，自称智能水平相当于 2–3T 参数模型；但 750B 模型本身没有公布跑分，API 和权重要等安全评估。 编程智能体从“写代码”走到“批代码”…</summary>
-  </entry>
-  <entry>
-    <title>每日简报 · 2026年11月23日</title>
-    <link rel="alternate" type="text/html" href="https://jianbao.space/2026/2026-11-23.html"/>
-    <id>https://jianbao.space/2026/2026-11-23.html</id>
-    <published>2026-11-23T08:00:00+08:00</published>
-    <updated>2026-11-23T08:00:00+08:00</updated>
-    <category term="每日简报"/>
-    <summary>AI 协作的黎曼猜想证明通过形式化检验；美国芯片新规波及 16/14 纳米消费芯片，英伟达再遭 SEC 会计调查；科学栏看韦尼克区新功能与华南直立人。</summary>
   </entry>
 </feed>
