@@ -9,6 +9,15 @@
   <author><name>每日简报</name></author>
   <icon>https://jianbao.space/favicon-32.png</icon>
   <entry>
+    <title>每日简报 · 2026年12月15日</title>
+    <link rel="alternate" type="text/html" href="https://jianbao.space/2026/2026-12-15.html"/>
+    <id>https://jianbao.space/2026/2026-12-15.html</id>
+    <published>2026-12-15T08:00:00+08:00</published>
+    <updated>2026-12-15T08:00:00+08:00</updated>
+    <category term="每日简报"/>
+    <summary>DeepSeek 开源新模型，甲骨文云收入增 80%，英国与巴西要求 Meta 让对手 AI 留在 WhatsApp。</summary>
+  </entry>
+  <entry>
     <title>AI 前沿情报日报｜2026-12-15</title>
     <link rel="alternate" type="text/html" href="https://jianbao.space/ai/2026-12-15.html"/>
     <id>https://jianbao.space/ai/2026-12-15.html</id>
@@ -268,14 +277,5 @@
     <updated>2026-11-25T08:00:00+08:00</updated>
     <category term="AI 前沿情报日报"/>
     <summary>前沿实验室内部的安全分歧公开化：Axios 援引二十多位知情人称，Anthropic 与 OpenAI 的未发布模型强到许多员工认为无法安全公开，内部在争论是否只做内部部署，甚至是否继续训练新模型。 OpenAI 称 GPT-6 系列只靠…</summary>
-  </entry>
-  <entry>
-    <title>每日简报 · 2026年11月24日</title>
-    <link rel="alternate" type="text/html" href="https://jianbao.space/2026/2026-11-24.html"/>
-    <id>https://jianbao.space/2026/2026-11-24.html</id>
-    <published>2026-11-24T08:00:00+08:00</published>
-    <updated>2026-11-24T08:00:00+08:00</updated>
-    <category term="每日简报"/>
-    <summary>CrowdStrike 拟以约 439 亿美元收购 Zscaler，英伟达恢复黄仁勋职务带动美股反弹；AI 栏看循环架构与自动批准代码，科学栏看连续多肽合成。</summary>
   </entry>
 </feed>
