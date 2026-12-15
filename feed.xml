@@ -5,9 +5,18 @@
   <id>https://jianbao.space/</id>
   <link rel="alternate" type="text/html" href="https://jianbao.space/"/>
   <link rel="self" type="application/atom+xml" href="https://jianbao.space/feed.xml"/>
-  <updated>2026-12-15T08:00:00+08:00</updated>
+  <updated>2026-12-16T08:00:00+08:00</updated>
   <author><name>每日简报</name></author>
   <icon>https://jianbao.space/favicon-32.png</icon>
+  <entry>
+    <title>AI 前沿情报日报｜2026-12-16</title>
+    <link rel="alternate" type="text/html" href="https://jianbao.space/ai/2026-12-16.html"/>
+    <id>https://jianbao.space/ai/2026-12-16.html</id>
+    <published>2026-12-16T08:00:00+08:00</published>
+    <updated>2026-12-16T08:00:00+08:00</updated>
+    <category term="AI 前沿情报日报"/>
+    <summary>最重要的变化：Anthropic 首次系统公开内部智能体规模——10 月同时运行约 4.3 万个智能体，员工约 5300 人，七成以上智能体以 10 个以上成组协作。AI 参与 AI 研发已是日常运转方式，但 Anthropic 自己也承…</summary>
+  </entry>
   <entry>
     <title>每日简报 · 2026年12月15日</title>
     <link rel="alternate" type="text/html" href="https://jianbao.space/2026/2026-12-15.html"/>
@@ -268,14 +277,5 @@
     <updated>2026-11-25T08:00:00+08:00</updated>
     <category term="每日简报"/>
     <summary>华为在美被判 10 项罪名成立，戴尔 AI 订单推动收入翻倍；AI 栏看内部模型安全争议与蛋白质设计，抗衰栏看睡眠与器官衰老。</summary>
-  </entry>
-  <entry>
-    <title>AI 前沿情报日报｜2026-11-25</title>
-    <link rel="alternate" type="text/html" href="https://jianbao.space/ai/2026-11-25.html"/>
-    <id>https://jianbao.space/ai/2026-11-25.html</id>
-    <published>2026-11-25T08:00:00+08:00</published>
-    <updated>2026-11-25T08:00:00+08:00</updated>
-    <category term="AI 前沿情报日报"/>
-    <summary>前沿实验室内部的安全分歧公开化：Axios 援引二十多位知情人称，Anthropic 与 OpenAI 的未发布模型强到许多员工认为无法安全公开，内部在争论是否只做内部部署，甚至是否继续训练新模型。 OpenAI 称 GPT-6 系列只靠…</summary>
   </entry>
 </feed>
