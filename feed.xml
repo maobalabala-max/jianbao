@@ -9,6 +9,15 @@
   <author><name>每日简报</name></author>
   <icon>https://jianbao.space/favicon-32.png</icon>
   <entry>
+    <title>每日简报 · 2026年12月16日</title>
+    <link rel="alternate" type="text/html" href="https://jianbao.space/2026/2026-12-16.html"/>
+    <id>https://jianbao.space/2026/2026-12-16.html</id>
+    <published>2026-12-16T08:00:00+08:00</published>
+    <updated>2026-12-16T08:00:00+08:00</updated>
+    <category term="每日简报"/>
+    <summary>Cloudflare 签下 86 亿美元 CPU 算力合同，AI 帮侦探标出约 750 篇随机数造假嫌疑论文，抗阻训练在随机试验中让脑龄年轻 1–2 岁。</summary>
+  </entry>
+  <entry>
     <title>AI 前沿情报日报｜2026-12-16</title>
     <link rel="alternate" type="text/html" href="https://jianbao.space/ai/2026-12-16.html"/>
     <id>https://jianbao.space/ai/2026-12-16.html</id>
@@ -268,14 +277,5 @@
     <updated>2026-11-26T08:00:00+08:00</updated>
     <category term="AI 前沿情报日报"/>
     <summary>OpenAI 公开一批由未发布内部模型完成的数学手稿，声称一举解决矩阵乘法指数、斯梅尔第九问题等多个经典难题；Lean 机器验证只覆盖部分结论，人类数学界尚未核查，暂应视为待验证的强主张。 Anthropic 公布用 Claude 把核心…</summary>
-  </entry>
-  <entry>
-    <title>每日简报 · 2026年11月25日</title>
-    <link rel="alternate" type="text/html" href="https://jianbao.space/2026/2026-11-25.html"/>
-    <id>https://jianbao.space/2026/2026-11-25.html</id>
-    <published>2026-11-25T08:00:00+08:00</published>
-    <updated>2026-11-25T08:00:00+08:00</updated>
-    <category term="每日简报"/>
-    <summary>华为在美被判 10 项罪名成立，戴尔 AI 订单推动收入翻倍；AI 栏看内部模型安全争议与蛋白质设计，抗衰栏看睡眠与器官衰老。</summary>
   </entry>
 </feed>
