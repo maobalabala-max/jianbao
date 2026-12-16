@@ -5,9 +5,18 @@
   <id>https://jianbao.space/</id>
   <link rel="alternate" type="text/html" href="https://jianbao.space/"/>
   <link rel="self" type="application/atom+xml" href="https://jianbao.space/feed.xml"/>
-  <updated>2026-12-16T08:00:00+08:00</updated>
+  <updated>2026-12-17T08:00:00+08:00</updated>
   <author><name>每日简报</name></author>
   <icon>https://jianbao.space/favicon-32.png</icon>
+  <entry>
+    <title>AI 前沿情报日报｜2026-12-17</title>
+    <link rel="alternate" type="text/html" href="https://jianbao.space/ai/2026-12-17.html"/>
+    <id>https://jianbao.space/ai/2026-12-17.html</id>
+    <published>2026-12-17T08:00:00+08:00</published>
+    <updated>2026-12-17T08:00:00+08:00</updated>
+    <category term="AI 前沿情报日报"/>
+    <summary>最重要的变化：美国四个州把前沿实验室告上联邦法院，请求法官在独立评估证明安全之前，叫停新一代高风险模型的训练与发布。监管压力从立法提案转向司法程序。 谷歌推出首个专用网络安全前沿模型 Gemini Titanium，只向经审核的伙伴开放；…</summary>
+  </entry>
   <entry>
     <title>每日简报 · 2026年12月16日</title>
     <link rel="alternate" type="text/html" href="https://jianbao.space/2026/2026-12-16.html"/>
@@ -268,14 +277,5 @@
     <updated>2026-11-26T08:00:00+08:00</updated>
     <category term="每日简报"/>
     <summary>标普把英伟达评级列入负面观察，AI 基础设施股与债同跌；Nature 同日刊出华南古人类与马约拉纳比特，抗衰栏看血糖、肥胖与认知。</summary>
-  </entry>
-  <entry>
-    <title>AI 前沿情报日报｜2026-11-26</title>
-    <link rel="alternate" type="text/html" href="https://jianbao.space/ai/2026-11-26.html"/>
-    <id>https://jianbao.space/ai/2026-11-26.html</id>
-    <published>2026-11-26T08:00:00+08:00</published>
-    <updated>2026-11-26T08:00:00+08:00</updated>
-    <category term="AI 前沿情报日报"/>
-    <summary>OpenAI 公开一批由未发布内部模型完成的数学手稿，声称一举解决矩阵乘法指数、斯梅尔第九问题等多个经典难题；Lean 机器验证只覆盖部分结论，人类数学界尚未核查，暂应视为待验证的强主张。 Anthropic 公布用 Claude 把核心…</summary>
   </entry>
 </feed>
