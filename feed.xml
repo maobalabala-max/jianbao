@@ -9,6 +9,15 @@
   <author><name>每日简报</name></author>
   <icon>https://jianbao.space/favicon-32.png</icon>
   <entry>
+    <title>每日简报 · 2026年12月17日</title>
+    <link rel="alternate" type="text/html" href="https://jianbao.space/2026/2026-12-17.html"/>
+    <id>https://jianbao.space/2026/2026-12-17.html</id>
+    <published>2026-12-17T08:00:00+08:00</published>
+    <updated>2026-12-17T08:00:00+08:00</updated>
+    <category term="每日简报"/>
+    <summary>美国四州起诉前沿 AI 实验室并请求法院叫停高风险模型，三个团队在 Nature 报告约 0 °C 超导，DO-HEALTH 试验显示每天 1 克鱼油三年内小幅提升老人内在能力。</summary>
+  </entry>
+  <entry>
     <title>AI 前沿情报日报｜2026-12-17</title>
     <link rel="alternate" type="text/html" href="https://jianbao.space/ai/2026-12-17.html"/>
     <id>https://jianbao.space/ai/2026-12-17.html</id>
@@ -268,14 +277,5 @@
     <updated>2026-11-27T08:00:00+08:00</updated>
     <category term="AI 前沿情报日报"/>
     <summary>美国的算力管控和美国实验室的反蒸馏措施，开始明显拖慢中国头部实验室：据路透，智谱约 3 万亿参数的 GLM-5.5 错过 11 月发布，可能推迟到 2027 年一季度或更晚；月之暗面预计大版本间隔会从半年拉长到一年。 英伟达据报暂停向马来…</summary>
-  </entry>
-  <entry>
-    <title>每日简报 · 2026年11月26日</title>
-    <link rel="alternate" type="text/html" href="https://jianbao.space/2026/2026-11-26.html"/>
-    <id>https://jianbao.space/2026/2026-11-26.html</id>
-    <published>2026-11-26T08:00:00+08:00</published>
-    <updated>2026-11-26T08:00:00+08:00</updated>
-    <category term="每日简报"/>
-    <summary>标普把英伟达评级列入负面观察，AI 基础设施股与债同跌；Nature 同日刊出华南古人类与马约拉纳比特，抗衰栏看血糖、肥胖与认知。</summary>
   </entry>
 </feed>
