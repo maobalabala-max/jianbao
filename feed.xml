@@ -5,9 +5,18 @@
   <id>https://jianbao.space/</id>
   <link rel="alternate" type="text/html" href="https://jianbao.space/"/>
   <link rel="self" type="application/atom+xml" href="https://jianbao.space/feed.xml"/>
-  <updated>2026-12-17T08:00:00+08:00</updated>
+  <updated>2026-12-18T08:00:00+08:00</updated>
   <author><name>每日简报</name></author>
   <icon>https://jianbao.space/favicon-32.png</icon>
+  <entry>
+    <title>AI 前沿情报日报｜2026-12-18</title>
+    <link rel="alternate" type="text/html" href="https://jianbao.space/ai/2026-12-18.html"/>
+    <id>https://jianbao.space/ai/2026-12-18.html</id>
+    <published>2026-12-18T08:00:00+08:00</published>
+    <updated>2026-12-18T08:00:00+08:00</updated>
+    <category term="AI 前沿情报日报"/>
+    <summary>最重要的变化：一位清华博士后借助 GPT-6.3 Astra 找到椭圆曲线离散对数的亚指数算法，并公开了论文和 Lean 证明。这是 12 月初以来密码学风波中第一个公开、可核对的椭圆曲线结果；对 256 位曲线仍慢于现有最佳攻击，但一天…</summary>
+  </entry>
   <entry>
     <title>每日简报 · 2026年12月17日</title>
     <link rel="alternate" type="text/html" href="https://jianbao.space/2026/2026-12-17.html"/>
@@ -268,14 +277,5 @@
     <updated>2026-11-27T08:00:00+08:00</updated>
     <category term="每日简报"/>
     <summary>美国算力新规开始拖慢中国大模型，英伟达暂停东南亚发货；ISSCC 录用论文中国占四成五，磷化铌纳米线挑战铜互连；抗衰栏看衰弱的社会差距与卵子老化。</summary>
-  </entry>
-  <entry>
-    <title>AI 前沿情报日报｜2026-11-27</title>
-    <link rel="alternate" type="text/html" href="https://jianbao.space/ai/2026-11-27.html"/>
-    <id>https://jianbao.space/ai/2026-11-27.html</id>
-    <published>2026-11-27T08:00:00+08:00</published>
-    <updated>2026-11-27T08:00:00+08:00</updated>
-    <category term="AI 前沿情报日报"/>
-    <summary>美国的算力管控和美国实验室的反蒸馏措施，开始明显拖慢中国头部实验室：据路透，智谱约 3 万亿参数的 GLM-5.5 错过 11 月发布，可能推迟到 2027 年一季度或更晚；月之暗面预计大版本间隔会从半年拉长到一年。 英伟达据报暂停向马来…</summary>
   </entry>
 </feed>
