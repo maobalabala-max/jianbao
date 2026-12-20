@@ -5,9 +5,18 @@
   <id>https://jianbao.space/</id>
   <link rel="alternate" type="text/html" href="https://jianbao.space/"/>
   <link rel="self" type="application/atom+xml" href="https://jianbao.space/feed.xml"/>
-  <updated>2026-12-18T08:00:00+08:00</updated>
+  <updated>2026-12-21T08:00:00+08:00</updated>
   <author><name>每日简报</name></author>
   <icon>https://jianbao.space/favicon-32.png</icon>
+  <entry>
+    <title>AI 前沿情报日报｜2026-12-21</title>
+    <link rel="alternate" type="text/html" href="https://jianbao.space/ai/2026-12-21.html"/>
+    <id>https://jianbao.space/ai/2026-12-21.html</id>
+    <published>2026-12-21T08:00:00+08:00</published>
+    <updated>2026-12-21T08:00:00+08:00</updated>
+    <category term="AI 前沿情报日报"/>
+    <summary>最重要的变化：OpenAI 12 月 19 日公开由内部模型完成的伯奇和斯温纳顿-戴尔（BSD）猜想秩猜想证明，MIT 数学家 Andrew Sutherland 随后独立重放了 Lean 形式化证明，48 项检查全部通过。这是继黎曼猜想…</summary>
+  </entry>
   <entry>
     <title>每日简报 · 2026年12月18日</title>
     <link rel="alternate" type="text/html" href="https://jianbao.space/2026/2026-12-18.html"/>
@@ -268,14 +277,5 @@
     <updated>2026-11-30T08:00:00+08:00</updated>
     <category term="每日简报"/>
     <summary>密码学家成立审查组，但Anthropic破密传闻仍未证实；卫星测出非洲沿海城市下沉或放大洪涝；大学入学系统遭入侵，阿尔茨海默序贯筛查显示可减少后续检查。</summary>
-  </entry>
-  <entry>
-    <title>AI 前沿情报日报｜2026-11-30</title>
-    <link rel="alternate" type="text/html" href="https://jianbao.space/ai/2026-11-30.html"/>
-    <id>https://jianbao.space/ai/2026-11-30.html</id>
-    <published>2026-11-30T08:00:00+08:00</published>
-    <updated>2026-11-30T08:00:00+08:00</updated>
-    <category term="AI 前沿情报日报"/>
-    <summary>密码学家成立独立审查组 CIRG；MIT 工作坊日程里曾出现“理解 Anthropic 结果”的时段，11 月 29 日被改成“讨论”。Anthropic 取得重大破密进展仍未经官方证实，也没有公开证据表明已部署的密码系统已被实用攻破。…</summary>
   </entry>
 </feed>
