@@ -5,9 +5,18 @@
   <id>https://jianbao.space/</id>
   <link rel="alternate" type="text/html" href="https://jianbao.space/"/>
   <link rel="self" type="application/atom+xml" href="https://jianbao.space/feed.xml"/>
-  <updated>2026-12-21T08:00:00+08:00</updated>
+  <updated>2026-12-22T08:00:00+08:00</updated>
   <author><name>每日简报</name></author>
   <icon>https://jianbao.space/favicon-32.png</icon>
+  <entry>
+    <title>AI 前沿情报日报｜2026-12-22</title>
+    <link rel="alternate" type="text/html" href="https://jianbao.space/ai/2026-12-22.html"/>
+    <id>https://jianbao.space/ai/2026-12-22.html</id>
+    <published>2026-12-22T08:00:00+08:00</published>
+    <updated>2026-12-22T08:00:00+08:00</updated>
+    <category term="AI 前沿情报日报"/>
+    <summary>前沿模型的分发方式正在分化：OpenAI 通过 Voyager 计划向少数机构开放未公开发布的 GPT-Ada，Anthropic 在发布 Claude Opus 5.6 与 Sonnet 5.6 的同时对部分高风险及 LLM 预训练请求…</summary>
+  </entry>
   <entry>
     <title>每日简报 · 2026年12月21日</title>
     <link rel="alternate" type="text/html" href="https://jianbao.space/2026/2026-12-21.html"/>
@@ -268,14 +277,5 @@
     <updated>2026-12-01T08:00:00+08:00</updated>
     <category term="每日简报"/>
     <summary>Anthropic推迟下一代预训练，OpenAI提出能力上限；AI格密码攻击只停在理论层面；英伟达在以色列扩建算力，昆州暂停数据中心审批；面部照片可预测急诊死亡风险。</summary>
-  </entry>
-  <entry>
-    <title>AI 前沿情报日报｜2026-12-01</title>
-    <link rel="alternate" type="text/html" href="https://jianbao.space/ai/2026-12-01.html"/>
-    <id>https://jianbao.space/ai/2026-12-01.html</id>
-    <published>2026-12-01T08:00:00+08:00</published>
-    <updated>2026-12-01T08:00:00+08:00</updated>
-    <category term="AI 前沿情报日报"/>
-    <summary>破密传闻落地为一组可核对的数学结果：Anthropic 公开四篇格密码论文及 Lean 形式化证明，核心是一个攻击部分 Module-LWE、Ring-LWE 问题的量子准多项式时间算法。对现行 ML-KEM、ML-DSA 远不实用，与…</summary>
   </entry>
 </feed>
