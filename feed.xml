@@ -9,6 +9,15 @@
   <author><name>每日简报</name></author>
   <icon>https://jianbao.space/favicon-32.png</icon>
   <entry>
+    <title>每日简报 · 2026年12月21日</title>
+    <link rel="alternate" type="text/html" href="https://jianbao.space/2026/2026-12-21.html"/>
+    <id>https://jianbao.space/2026/2026-12-21.html</id>
+    <published>2026-12-21T08:00:00+08:00</published>
+    <updated>2026-12-21T08:00:00+08:00</updated>
+    <category term="每日简报"/>
+    <summary>OpenAI 公开 BSD 秩猜想 Lean 证明，微软将后量子加密迁移提前至 2027 年底，美参议院全票通过芯片出口管制合并案，首个活体衰老细胞 PET 示踪剂在人体临床中获验证。</summary>
+  </entry>
+  <entry>
     <title>AI 前沿情报日报｜2026-12-21</title>
     <link rel="alternate" type="text/html" href="https://jianbao.space/ai/2026-12-21.html"/>
     <id>https://jianbao.space/ai/2026-12-21.html</id>
@@ -268,14 +277,5 @@
     <updated>2026-12-01T08:00:00+08:00</updated>
     <category term="AI 前沿情报日报"/>
     <summary>破密传闻落地为一组可核对的数学结果：Anthropic 公开四篇格密码论文及 Lean 形式化证明，核心是一个攻击部分 Module-LWE、Ring-LWE 问题的量子准多项式时间算法。对现行 ML-KEM、ML-DSA 远不实用，与…</summary>
-  </entry>
-  <entry>
-    <title>每日简报 · 2026年11月30日</title>
-    <link rel="alternate" type="text/html" href="https://jianbao.space/2026/2026-11-30.html"/>
-    <id>https://jianbao.space/2026/2026-11-30.html</id>
-    <published>2026-11-30T08:00:00+08:00</published>
-    <updated>2026-11-30T08:00:00+08:00</updated>
-    <category term="每日简报"/>
-    <summary>密码学家成立审查组，但Anthropic破密传闻仍未证实；卫星测出非洲沿海城市下沉或放大洪涝；大学入学系统遭入侵，阿尔茨海默序贯筛查显示可减少后续检查。</summary>
   </entry>
 </feed>
