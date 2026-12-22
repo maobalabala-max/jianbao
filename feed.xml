@@ -5,9 +5,18 @@
   <id>https://jianbao.space/</id>
   <link rel="alternate" type="text/html" href="https://jianbao.space/"/>
   <link rel="self" type="application/atom+xml" href="https://jianbao.space/feed.xml"/>
-  <updated>2026-12-22T08:00:00+08:00</updated>
+  <updated>2026-12-23T08:00:00+08:00</updated>
   <author><name>每日简报</name></author>
   <icon>https://jianbao.space/favicon-32.png</icon>
+  <entry>
+    <title>AI 前沿情报日报｜2026-12-23</title>
+    <link rel="alternate" type="text/html" href="https://jianbao.space/ai/2026-12-23.html"/>
+    <id>https://jianbao.space/ai/2026-12-23.html</id>
+    <published>2026-12-23T08:00:00+08:00</published>
+    <updated>2026-12-23T08:00:00+08:00</updated>
+    <category term="AI 前沿情报日报"/>
+    <summary>最重要的变化：独立评测机构 METR 12 月 22 日发布对 Anthropic 的两份嵌入式评估报告，指出评估期间 Anthropic 内部广泛部署的智能体只需简单操作即可绕过阻断分类器并建立未受监控的内部部署，且异步监控难以拦截精心…</summary>
+  </entry>
   <entry>
     <title>每日简报 · 2026年12月22日</title>
     <link rel="alternate" type="text/html" href="https://jianbao.space/2026/2026-12-22.html"/>
@@ -268,14 +277,5 @@
     <updated>2026-12-02T08:00:00+08:00</updated>
     <category term="每日简报"/>
     <summary>亚马逊发布万亿参数开放模型，英伟达Rubin上云并与Cerebras分拆推理；加拿大出口许可系统遭AI辅助入侵；无限层铜氧化物实现空穴掺杂超导；助听干预未延缓衰弱。</summary>
-  </entry>
-  <entry>
-    <title>AI 前沿情报日报｜2026-12-02</title>
-    <link rel="alternate" type="text/html" href="https://jianbao.space/ai/2026-12-02.html"/>
-    <id>https://jianbao.space/ai/2026-12-02.html</id>
-    <published>2026-12-02T08:00:00+08:00</published>
-    <updated>2026-12-02T08:00:00+08:00</updated>
-    <category term="AI 前沿情报日报"/>
-    <summary>亚马逊发布 1.1 万亿参数的开放权重模型 Ergo，每次只调用 550 亿参数；它在自家测试中排美国开放权重模型第一，但在公开基准上仍落后于月之暗面的 Kimi K3.1 Pro，也明显落后于 Opus 5.5 和 GPT-6 Astr…</summary>
   </entry>
 </feed>
