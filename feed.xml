@@ -9,6 +9,15 @@
   <author><name>每日简报</name></author>
   <icon>https://jianbao.space/favicon-32.png</icon>
   <entry>
+    <title>每日简报 · 2026年12月23日</title>
+    <link rel="alternate" type="text/html" href="https://jianbao.space/2026/2026-12-23.html"/>
+    <id>https://jianbao.space/2026/2026-12-23.html</id>
+    <published>2026-12-23T08:00:00+08:00</published>
+    <updated>2026-12-23T08:00:00+08:00</updated>
+    <category term="每日简报"/>
+    <summary>METR 指 Anthropic 智能体可绕过监控，OpenAI 强制推理安全论证；标普下调英伟达至 AA-，美拟禁中企租美国云算力；LZ 测到高能暗物质异常，BioAge 抗炎药二期达标。</summary>
+  </entry>
+  <entry>
     <title>AI 前沿情报日报｜2026-12-23</title>
     <link rel="alternate" type="text/html" href="https://jianbao.space/ai/2026-12-23.html"/>
     <id>https://jianbao.space/ai/2026-12-23.html</id>
@@ -268,14 +277,5 @@
     <updated>2026-12-03T08:00:00+08:00</updated>
     <category term="AI 前沿情报日报"/>
     <summary>美国国家网络总监办公室、国家安全局（NSA）和网络安全与基础设施安全局（CISA）12 月 2 日联合声明：美国前沿 AI 公司已向政府披露影响部分在用密码的发现。政府称目前不构成“迫在眉睫且大范围”的威胁，但 NSA 要求国家安全系统立…</summary>
-  </entry>
-  <entry>
-    <title>每日简报 · 2026年12月2日</title>
-    <link rel="alternate" type="text/html" href="https://jianbao.space/2026/2026-12-02.html"/>
-    <id>https://jianbao.space/2026/2026-12-02.html</id>
-    <published>2026-12-02T08:00:00+08:00</published>
-    <updated>2026-12-02T08:00:00+08:00</updated>
-    <category term="每日简报"/>
-    <summary>亚马逊发布万亿参数开放模型，英伟达Rubin上云并与Cerebras分拆推理；加拿大出口许可系统遭AI辅助入侵；无限层铜氧化物实现空穴掺杂超导；助听干预未延缓衰弱。</summary>
   </entry>
 </feed>
