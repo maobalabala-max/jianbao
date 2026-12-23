@@ -5,9 +5,18 @@
   <id>https://jianbao.space/</id>
   <link rel="alternate" type="text/html" href="https://jianbao.space/"/>
   <link rel="self" type="application/atom+xml" href="https://jianbao.space/feed.xml"/>
-  <updated>2026-12-23T08:00:00+08:00</updated>
+  <updated>2026-12-24T08:00:00+08:00</updated>
   <author><name>每日简报</name></author>
   <icon>https://jianbao.space/favicon-32.png</icon>
+  <entry>
+    <title>AI 前沿情报日报｜2026-12-24</title>
+    <link rel="alternate" type="text/html" href="https://jianbao.space/ai/2026-12-24.html"/>
+    <id>https://jianbao.space/ai/2026-12-24.html</id>
+    <published>2026-12-24T08:00:00+08:00</published>
+    <updated>2026-12-24T08:00:00+08:00</updated>
+    <category term="AI 前沿情报日报"/>
+    <summary>最重要的变化：OpenAI CEO Sam Altman 美国时间 12 月 23 日公开提议设立美国联邦 AI 安全机构，主张针对少数头部实验室设立共同能力上限与安全论证门槛，并称最终需限制 AI 相对人类的智能上限。 AI 驱动的网络…</summary>
+  </entry>
   <entry>
     <title>每日简报 · 2026年12月23日</title>
     <link rel="alternate" type="text/html" href="https://jianbao.space/2026/2026-12-23.html"/>
@@ -268,14 +277,5 @@
     <updated>2026-12-03T08:00:00+08:00</updated>
     <category term="每日简报"/>
     <summary>美国三部门以AI破密发现为由要求加速迁移密码；微软披露AI辅助入侵13分钟攻陷服务器；Gaia第四批数据发布；稀疏激波首获实验证据。</summary>
-  </entry>
-  <entry>
-    <title>AI 前沿情报日报｜2026-12-03</title>
-    <link rel="alternate" type="text/html" href="https://jianbao.space/ai/2026-12-03.html"/>
-    <id>https://jianbao.space/ai/2026-12-03.html</id>
-    <published>2026-12-03T08:00:00+08:00</published>
-    <updated>2026-12-03T08:00:00+08:00</updated>
-    <category term="AI 前沿情报日报"/>
-    <summary>美国国家网络总监办公室、国家安全局（NSA）和网络安全与基础设施安全局（CISA）12 月 2 日联合声明：美国前沿 AI 公司已向政府披露影响部分在用密码的发现。政府称目前不构成“迫在眉睫且大范围”的威胁，但 NSA 要求国家安全系统立…</summary>
   </entry>
 </feed>
