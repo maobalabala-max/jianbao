@@ -9,6 +9,15 @@
   <author><name>每日简报</name></author>
   <icon>https://jianbao.space/favicon-32.png</icon>
   <entry>
+    <title>每日简报 · 2026年12月24日</title>
+    <link rel="alternate" type="text/html" href="https://jianbao.space/2026/2026-12-24.html"/>
+    <id>https://jianbao.space/2026/2026-12-24.html</id>
+    <published>2026-12-24T08:00:00+08:00</published>
+    <updated>2026-12-24T08:00:00+08:00</updated>
+    <category term="每日简报"/>
+    <summary>AI 网络攻击月内激增 30 倍，Palo Alto Networks 拟收购 Terra Security，Altman 呼吁设联邦 AI 机构；SK 海力士百亿美元设芯片基金，稀土反制风声再起；量子无照射读出与芯片时间晶体锁相突破。</summary>
+  </entry>
+  <entry>
     <title>AI 前沿情报日报｜2026-12-24</title>
     <link rel="alternate" type="text/html" href="https://jianbao.space/ai/2026-12-24.html"/>
     <id>https://jianbao.space/ai/2026-12-24.html</id>
@@ -268,14 +277,5 @@
     <updated>2026-12-04T08:00:00+08:00</updated>
     <category term="AI 前沿情报日报"/>
     <summary>AI 破密风波继续升级：九家科技公司联署支持美国政府的后量子迁移指引，Cloudflare 把全面后量子的目标从 2029 年提前到 2027 年；英国《金融时报》称触发 NSA 警报的是 OpenAI 和 Anthropic 私下披露的…</summary>
-  </entry>
-  <entry>
-    <title>每日简报 · 2026年12月3日</title>
-    <link rel="alternate" type="text/html" href="https://jianbao.space/2026/2026-12-03.html"/>
-    <id>https://jianbao.space/2026/2026-12-03.html</id>
-    <published>2026-12-03T08:00:00+08:00</published>
-    <updated>2026-12-03T08:00:00+08:00</updated>
-    <category term="每日简报"/>
-    <summary>美国三部门以AI破密发现为由要求加速迁移密码；微软披露AI辅助入侵13分钟攻陷服务器；Gaia第四批数据发布；稀疏激波首获实验证据。</summary>
   </entry>
 </feed>
