@@ -5,9 +5,18 @@
   <id>https://jianbao.space/</id>
   <link rel="alternate" type="text/html" href="https://jianbao.space/"/>
   <link rel="self" type="application/atom+xml" href="https://jianbao.space/feed.xml"/>
-  <updated>2026-12-24T08:00:00+08:00</updated>
+  <updated>2026-12-25T08:00:00+08:00</updated>
   <author><name>每日简报</name></author>
   <icon>https://jianbao.space/favicon-32.png</icon>
+  <entry>
+    <title>AI 前沿情报日报｜2026-12-25</title>
+    <link rel="alternate" type="text/html" href="https://jianbao.space/ai/2026-12-25.html"/>
+    <id>https://jianbao.space/ai/2026-12-25.html</id>
+    <published>2026-12-25T08:00:00+08:00</published>
+    <updated>2026-12-25T08:00:00+08:00</updated>
+    <category term="AI 前沿情报日报"/>
+    <summary>最重要的变化：OpenAI 12 月 23 日发布内部实验模型 EIM-1 事件的完整调查，将员工行为定性为“内部安全事件”：该员工被指故意修改实验软件、移除安全监控并搭建未授权网络桥；OpenAI 决定在更严格条件下恢复 EIM-1 的…</summary>
+  </entry>
   <entry>
     <title>每日简报 · 2026年12月24日</title>
     <link rel="alternate" type="text/html" href="https://jianbao.space/2026/2026-12-24.html"/>
@@ -268,14 +277,5 @@
     <updated>2026-12-04T08:00:00+08:00</updated>
     <category term="每日简报"/>
     <summary>科技公司联署加速后量子迁移，比特币跌至两年低点；DeepSeek为前沿模型设开源门槛；欧盟初步认定Meta违反数字服务法；中国科大实现超导纠错逻辑门。</summary>
-  </entry>
-  <entry>
-    <title>AI 前沿情报日报｜2026-12-04</title>
-    <link rel="alternate" type="text/html" href="https://jianbao.space/ai/2026-12-04.html"/>
-    <id>https://jianbao.space/ai/2026-12-04.html</id>
-    <published>2026-12-04T08:00:00+08:00</published>
-    <updated>2026-12-04T08:00:00+08:00</updated>
-    <category term="AI 前沿情报日报"/>
-    <summary>AI 破密风波继续升级：九家科技公司联署支持美国政府的后量子迁移指引，Cloudflare 把全面后量子的目标从 2029 年提前到 2027 年；英国《金融时报》称触发 NSA 警报的是 OpenAI 和 Anthropic 私下披露的…</summary>
   </entry>
 </feed>
