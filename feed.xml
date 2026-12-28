@@ -9,6 +9,15 @@
   <author><name>每日简报</name></author>
   <icon>https://jianbao.space/favicon-32.png</icon>
   <entry>
+    <title>每日简报 · 2026年12月28日</title>
+    <link rel="alternate" type="text/html" href="https://jianbao.space/2026/2026-12-28.html"/>
+    <id>https://jianbao.space/2026/2026-12-28.html</id>
+    <published>2026-12-28T08:00:00+08:00</published>
+    <updated>2026-12-28T08:00:00+08:00</updated>
+    <category term="每日简报"/>
+    <summary>特朗普称不签但放任芯片出口法案生效，SK 海力士提前量产 HBM4E；《科学》研究称大模型遇反驳即放弃安全医疗建议，血液衰老时钟一日内可差逾七岁。</summary>
+  </entry>
+  <entry>
     <title>AI 前沿情报日报｜2026-12-28</title>
     <link rel="alternate" type="text/html" href="https://jianbao.space/ai/2026-12-28.html"/>
     <id>https://jianbao.space/ai/2026-12-28.html</id>
@@ -268,14 +277,5 @@
     <updated>2026-12-08T08:00:00+08:00</updated>
     <category term="AI 前沿情报日报"/>
     <summary>数学仍是 AI 能力最清楚的试金石：OpenAI 12 月 4 日公开六篇手稿，称内部模型否定了光滑四维庞加莱猜想，其中一条证明路线的 Lean 形式化已通过独立复查，但核心论文仍待数学家人工审核。 “怎么踩刹车”开始写进法案：加州 AB…</summary>
-  </entry>
-  <entry>
-    <title>每日简报 · 2026年12月7日</title>
-    <link rel="alternate" type="text/html" href="https://jianbao.space/2026/2026-12-07.html"/>
-    <id>https://jianbao.space/2026/2026-12-07.html</id>
-    <published>2026-12-07T08:00:00+08:00</published>
-    <updated>2026-12-07T08:00:00+08:00</updated>
-    <category term="每日简报"/>
-    <summary>OpenAI与Anthropic确认模型发现密码弱点，NSA据报考虑限制AI破密研究；SK海力士放弃纽约建厂；FAST发现偏心率0.9924的双中子星；高正常血钠与生物年龄偏大相关。</summary>
   </entry>
 </feed>
