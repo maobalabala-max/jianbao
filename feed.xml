@@ -9,6 +9,15 @@
   <author><name>每日简报</name></author>
   <icon>https://jianbao.space/favicon-32.png</icon>
   <entry>
+    <title>每日简报 · 2026年12月29日</title>
+    <link rel="alternate" type="text/html" href="https://jianbao.space/2026/2026-12-29.html"/>
+    <id>https://jianbao.space/2026/2026-12-29.html</id>
+    <published>2026-12-29T08:00:00+08:00</published>
+    <updated>2026-12-29T08:00:00+08:00</updated>
+    <category term="每日简报"/>
+    <summary>新加坡起诉 Megaspeed，中国人工智能法草案首审，Anthropic 移除桌面端采集模块；AI 巨头违约保险价创纪录，沃达丰遭攻击；多发性硬化脑衰老确诊前十年可见。</summary>
+  </entry>
+  <entry>
     <title>AI 前沿情报日报｜2026-12-29</title>
     <link rel="alternate" type="text/html" href="https://jianbao.space/ai/2026-12-29.html"/>
     <id>https://jianbao.space/ai/2026-12-29.html</id>
@@ -268,14 +277,5 @@
     <updated>2026-12-09T08:00:00+08:00</updated>
     <category term="AI 前沿情报日报"/>
     <summary>密码学成为前沿实验室第一条被写进使用政策的能力红线：Anthropic 12 月 8 日起禁止用 Claude 研究破解主流密码，并把该限制加到 Opus 5.5、Fable 5.2、Mythos 5.2 上。 监管诉求从实验室扩散到大厂…</summary>
-  </entry>
-  <entry>
-    <title>每日简报 · 2026年12月8日</title>
-    <link rel="alternate" type="text/html" href="https://jianbao.space/2026/2026-12-08.html"/>
-    <id>https://jianbao.space/2026/2026-12-08.html</id>
-    <published>2026-12-08T08:00:00+08:00</published>
-    <updated>2026-12-08T08:00:00+08:00</updated>
-    <category term="每日简报"/>
-    <summary>OpenAI称模型证伪光滑四维庞加莱猜想；英伟达因内控重大缺陷延迟提交季报；特斯拉与SpaceX终止合并谈判；罗曼望远镜发布首批图像；端粒酶启动子突变或护佑造血干细胞。</summary>
   </entry>
 </feed>
