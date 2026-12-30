@@ -9,6 +9,15 @@
   <author><name>每日简报</name></author>
   <icon>https://jianbao.space/favicon-32.png</icon>
   <entry>
+    <title>每日简报 · 2026年12月30日</title>
+    <link rel="alternate" type="text/html" href="https://jianbao.space/2026/2026-12-30.html"/>
+    <id>https://jianbao.space/2026/2026-12-30.html</id>
+    <published>2026-12-30T08:00:00+08:00</published>
+    <updated>2026-12-30T08:00:00+08:00</updated>
+    <category term="每日简报"/>
+    <summary>谷歌披露 Gemini 4 代码被盗，字节发布可编程世界模型；美国法官叫停股票永续合约，glibc 老漏洞可提权；ATLAS 见瞬子迹象，百岁老人研究质疑血液衰老标志物。</summary>
+  </entry>
+  <entry>
     <title>AI 前沿情报日报｜2026-12-30</title>
     <link rel="alternate" type="text/html" href="https://jianbao.space/ai/2026-12-30.html"/>
     <id>https://jianbao.space/ai/2026-12-30.html</id>
@@ -268,14 +277,5 @@
     <updated>2026-12-10T08:00:00+08:00</updated>
     <category term="AI 前沿情报日报"/>
     <summary>OpenAI 披露一个未命名内部模型：在没见过的工程仿真任务上，给它更多推理时间，平均得分从 0.26 升到 0.52，而公开的 Astra 只在 0.21–0.25 之间。这是今天最值得跟踪的能力信号，但缺少模型名称和对照细节。 企业智…</summary>
-  </entry>
-  <entry>
-    <title>每日简报 · 2026年12月9日</title>
-    <link rel="alternate" type="text/html" href="https://jianbao.space/2026/2026-12-09.html"/>
-    <id>https://jianbao.space/2026/2026-12-09.html</id>
-    <published>2026-12-09T08:00:00+08:00</published>
-    <updated>2026-12-09T08:00:00+08:00</updated>
-    <category term="每日简报"/>
-    <summary>欧盟把 AWS 与 Azure 列为首批云守门人，三星 144.6 亿美元收购数据中心散热商，丹麦 RCT 显示运动、NR、限时进食各管各的。</summary>
   </entry>
 </feed>
