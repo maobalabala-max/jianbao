@@ -9,6 +9,15 @@
   <author><name>每日简报</name></author>
   <icon>https://jianbao.space/favicon-32.png</icon>
   <entry>
+    <title>每日简报 · 2026年12月31日</title>
+    <link rel="alternate" type="text/html" href="https://jianbao.space/2026/2026-12-31.html"/>
+    <id>https://jianbao.space/2026/2026-12-31.html</id>
+    <published>2026-12-31T08:00:00+08:00</published>
+    <updated>2026-12-31T08:00:00+08:00</updated>
+    <category term="每日简报"/>
+    <summary>美国要求加速替换易受攻击的公钥算法，甲骨文据报借款买 OpenAI 芯片，怀俄明州因网攻进入紧急状态；CMS 确认全粲四夸克家族，抗体糖链指标与老人死亡风险相关。</summary>
+  </entry>
+  <entry>
     <title>AI 前沿情报日报｜2026-12-31</title>
     <link rel="alternate" type="text/html" href="https://jianbao.space/ai/2026-12-31.html"/>
     <id>https://jianbao.space/ai/2026-12-31.html</id>
@@ -268,14 +277,5 @@
     <updated>2026-12-11T08:00:00+08:00</updated>
     <category term="AI 前沿情报日报"/>
     <summary>今天没有新的前沿大模型发布；最实质的两条是能力与安全：OpenAI 展示 GPT-6.2 Astra 能自己写代码，从显微镜原始数据重建蛋白质结构；Anthropic 发现预训练数据本身会带来一部分“自发不对齐”行为。 英伟达在国会听证前…</summary>
-  </entry>
-  <entry>
-    <title>每日简报 · 2026年12月10日</title>
-    <link rel="alternate" type="text/html" href="https://jianbao.space/2026/2026-12-10.html"/>
-    <id>https://jianbao.space/2026/2026-12-10.html</id>
-    <published>2026-12-10T08:00:00+08:00</published>
-    <updated>2026-12-10T08:00:00+08:00</updated>
-    <category term="每日简报"/>
-    <summary>OpenAI 的 Astra 仿真任务得分翻倍却推高整车阻力，英伟达补交季报承认内控缺陷，两篇论文首次证实自由电子与光子纠缠。</summary>
   </entry>
 </feed>
