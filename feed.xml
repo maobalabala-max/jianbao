@@ -9,6 +9,15 @@
   <author><name>每日简报</name></author>
   <icon>https://jianbao.space/favicon-32.png</icon>
   <entry>
+    <title>每日简报 · 2027年1月1日</title>
+    <link rel="alternate" type="text/html" href="https://jianbao.space/2027/2027-01-01.html"/>
+    <id>https://jianbao.space/2027/2027-01-01.html</id>
+    <published>2027-01-01T08:00:00+08:00</published>
+    <updated>2027-01-01T08:00:00+08:00</updated>
+    <category term="每日简报"/>
+    <summary>SpaceXSI 发布 Grok 5 测试版，弗吉尼亚宣布网络紧急状态；美国对华芯片新法生效，反间谍条例公布；光场翻转电子自旋，心血管健康与预期寿命相关。</summary>
+  </entry>
+  <entry>
     <title>AI 前沿情报日报｜2027-01-01</title>
     <link rel="alternate" type="text/html" href="https://jianbao.space/ai/2027-01-01.html"/>
     <id>https://jianbao.space/ai/2027-01-01.html</id>
@@ -268,14 +277,5 @@
     <updated>2026-12-14T08:00:00+08:00</updated>
     <category term="AI 前沿情报日报"/>
     <summary>周末最大的新消息是 OpenAI 发布 GPT-6.3 Astra：首次能直接“听”和“看”音视频，并可连续工作数小时到一天以上；同时，行业风向在向“放慢与管控”移动。 Anthropic 把“自动化 AI 研发”的灾难性风险评级从“低”…</summary>
-  </entry>
-  <entry>
-    <title>每日简报 · 2026年12月11日</title>
-    <link rel="alternate" type="text/html" href="https://jianbao.space/2026/2026-12-11.html"/>
-    <id>https://jianbao.space/2026/2026-12-11.html</id>
-    <published>2026-12-11T08:00:00+08:00</published>
-    <updated>2026-12-11T08:00:00+08:00</updated>
-    <category term="每日简报"/>
-    <summary>英伟达拟收紧海外算力所有权，三星与博通的动作显示 AI 基础设施的资金继续流向散热与定制芯片。</summary>
   </entry>
 </feed>
